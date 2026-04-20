@@ -1,0 +1,625 @@
+[
+  {
+    "routeId": "main-route",
+    "subject": "Computer Science",
+    "headlineCn": "当前推荐更接近考文垂 Computer Science 主路径，就业出口覆盖软件、AI、数据与数字基础设施岗位。",
+    "headlineEn": "The current recommendation aligns most closely with Coventry's main Computer Science route, leading toward software, AI, data, and digital-infrastructure careers.",
+    "overviewCn": "这条路径主要参考考文垂 Computer Science MSci/BSc (Hons) 官方课程页。官网强调 programming、AI、data science、software development 和 cyber security 这些能力，因此页面会把当前推荐更明确地映射到通用软件开发、数据智能和数字平台岗位，而不是只停留在宽泛的“计算机相关工作”描述上。",
+    "overviewEn": "This route mainly references Coventry's official Computer Science MSci/BSc (Hons) page. The course page emphasises programming, AI, data science, software development, and cyber security, so the current recommendation is mapped more explicitly toward software engineering, data-intelligence, and digital-platform roles rather than a broad generic computing label.",
+    "basisCn": "岗位和能力重点主要依据考文垂 Computer Science 官方课程页；行业分组与阶段路线为系统基于官网内容做的归纳。",
+    "basisEn": "Role and skills emphasis is grounded mainly in Coventry's official Computer Science page; industry groupings and milestone stages are system-level syntheses based on that official content.",
+    "rolesCn": ["软件开发工程师", "AI 应用工程方向", "数据科学岗位", "网络与基础设施岗位", "数字产品开发岗位"],
+    "rolesEn": ["Software Engineer", "AI Application Roles", "Data Science Roles", "Network and Infrastructure Roles", "Digital Product Development Roles"],
+    "industriesCn": ["平台与互联网产品", "数据与智能技术", "企业 IT 与数字基础设施", "跨行业数字化团队"],
+    "industriesEn": ["Platform and internet products", "Data and intelligent technologies", "Enterprise IT and digital infrastructure", "Cross-sector digital teams"],
+    "skillsCn": ["编程与系统设计", "AI 与数据分析基础", "软件开发流程与测试", "团队沟通与职业实践"],
+    "skillsEn": ["Programming and systems design", "Foundations in AI and data analysis", "Software delivery workflows and testing", "Team communication and professional practice"],
+    "sources": [
+      {
+        "titleCn": "考文垂大学计算机科学本硕连读/本科（荣誉）课程页",
+        "titleEn": "Coventry University Computer Science MSci/BSc (Hons)",
+        "url": "https://www.coventry.ac.uk/course-structure/ug/eec/computer-science-mscibsc-hons/"
+      }
+    ],
+    "milestones": [
+      {
+        "stageCn": "0-2 年",
+        "stageEn": "0-2 years",
+        "titleCn": "先把代码、系统和项目做成作品",
+        "titleEn": "Turn code, systems, and projects into visible output",
+        "bodyCn": "早期重点是把编程、系统基础和课程项目做成能展示的成果，因为这条主路径最容易通向软件与平台型岗位。",
+        "bodyEn": "The early stage should turn programming, systems fundamentals, and coursework into visible portfolio output, because this core route connects most directly to software and platform roles."
+      },
+      {
+        "stageCn": "2-4 年",
+        "stageEn": "2-4 years",
+        "titleCn": "从通用计算机背景收敛到明确方向",
+        "titleEn": "Narrow from general computing into a clear focus",
+        "bodyCn": "中段更适合在软件、数据、AI 或数字基础设施中形成一个更清晰的主攻方向，让岗位画像变得具体。",
+        "bodyEn": "In the middle stage, it is best to settle into a clearer focus such as software, data, AI, or digital infrastructure so your employability story becomes more specific."
+      },
+      {
+        "stageCn": "4 年以后",
+        "stageEn": "After year 4",
+        "titleCn": "向专业技术岗位深化",
+        "titleEn": "Deepen into a technical specialism",
+        "bodyCn": "后续可以继续向平台工程、数据科学、AI 应用或网络方向深化，把学位训练转成稳定的技术专长。",
+        "bodyEn": "Later progression can deepen into platform engineering, data science, AI applications, or network-focused work, turning degree preparation into a stable technical specialism."
+      }
+    ]
+  },
+  {
+    "routeId": "alt-route",
+    "subject": "Computer Science",
+    "headlineCn": "当前推荐更接近软件工程路径，重心比通用计算机更偏向产品开发、测试与交付。",
+    "headlineEn": "The current recommendation is closer to the Software Engineering route, with stronger emphasis on product development, testing, and delivery than a general computing profile.",
+    "overviewCn": "这条路径主要参考考文垂 Software Engineering BSc (Hons) 官方课程页。官网把能力链条写得更清楚，从 requirements 到 development、testing 和 evaluation，再加上 web/app development、machine learning、data science 与 professional practice，因此系统会把这条推荐路径理解为更偏交付型的软件岗位。",
+    "overviewEn": "This route mainly references Coventry's official Software Engineering BSc (Hons) page. The page describes a clearer capability chain from requirements through development, testing, and evaluation, combined with web and app development, machine learning, data science, and professional practice, so the system treats this recommendation as more delivery-focused than a general computing route.",
+    "basisCn": "岗位与技能侧重主要参考考文垂 Software Engineering 官方课程页；岗位分组和阶段路线为系统归纳。",
+    "basisEn": "Role and skill emphasis is grounded mainly in Coventry's official Software Engineering page; role grouping and milestone stages are system syntheses.",
+    "rolesCn": ["软件开发工程师", "全栈开发工程师", "应用开发工程师", "质量保证与测试岗位", "技术架构支持岗位"],
+    "rolesEn": ["Software Engineer", "Full-stack Developer", "Application Developer", "Quality Assurance and Testing Roles", "Technical Architecture Support Roles"],
+    "industriesCn": ["软件产品团队", "企业应用与系统集成", "数据与 AI 应用开发", "安全与质量工程"],
+    "industriesEn": ["Software product teams", "Enterprise applications and systems integration", "Data and AI application development", "Security and quality engineering"],
+    "skillsCn": ["需求分析到测试交付", "Agile 协作与团队开发", "编程与架构理解", "专业伦理与沟通"],
+    "skillsEn": ["From requirements analysis to tested delivery", "Agile collaboration and team-based development", "Programming and architectural understanding", "Professional ethics and communication"],
+    "sources": [
+      {
+        "titleCn": "考文垂大学软件工程本科（荣誉）课程页",
+        "titleEn": "Coventry University Software Engineering BSc (Hons)",
+        "url": "https://www.coventry.ac.uk/course-structure/ug/eec/software-engineering-bsc/"
+      }
+    ],
+    "milestones": [
+      {
+        "stageCn": "0-2 年",
+        "stageEn": "0-2 years",
+        "titleCn": "先把开发流程和代码质量习惯建立起来",
+        "titleEn": "Build development workflow and code-quality habits first",
+        "bodyCn": "这条路径早期比起泛技术广度，更看重能不能把需求、实现、测试和协作流程连起来。",
+        "bodyEn": "Early on, this route values your ability to connect requirements, implementation, testing, and collaboration more than broad unspecialised technical exposure."
+      },
+      {
+        "stageCn": "2-4 年",
+        "stageEn": "2-4 years",
+        "titleCn": "把项目做成完整交付经历",
+        "titleEn": "Turn projects into full delivery experience",
+        "bodyCn": "中段最关键的是把课程或实习项目做成完整交付案例，让自己从“会写代码”变成“能交付产品”。",
+        "bodyEn": "The most important middle-stage step is to turn coursework or placement work into end-to-end delivery evidence so you are seen not just as someone who codes, but as someone who ships software."
+      },
+      {
+        "stageCn": "4 年以后",
+        "stageEn": "After year 4",
+        "titleCn": "向工程深度或架构能力发展",
+        "titleEn": "Develop toward engineering depth or architecture capability",
+        "bodyCn": "后续可以继续向平台、测试质量、架构支持或更专业的软件工程方向深化。",
+        "bodyEn": "Later progression can deepen into platform work, quality engineering, architecture support, or more specialised software engineering roles."
+      }
+    ]
+  },
+  {
+    "routeId": "data-route",
+    "subject": "Computer Science",
+    "headlineCn": "当前推荐更接近数据科学路径，就业画像会更偏向分析、建模和 AI 支撑。",
+    "headlineEn": "The current recommendation is closer to the Data Science route, with a stronger career profile in analytics, modelling, and AI-enabled decision support.",
+    "overviewCn": "这条路径主要参考考文垂 Data Science MSci/BSc (Hons) 官方课程页。官网把数学、统计、建模、编程和 AI 作为核心能力，并指出这些能力适用于 IT、healthcare、finance 等行业，因此页面会把这条推荐更明确地映射到数据分析、数据科学和机器学习支撑岗位。",
+    "overviewEn": "This route mainly references Coventry's official Data Science MSci/BSc (Hons) page. The course emphasises mathematics, statistics, modelling, programming, and AI as core capabilities and notes their relevance across sectors such as IT, healthcare, and finance, so this recommendation is mapped more directly toward analytics, data-science, and machine-learning support roles.",
+    "basisCn": "技能重点和行业方向主要依据考文垂 Data Science 官方课程页；岗位名称与阶段路线为系统归纳。",
+    "basisEn": "Skill focus and sector framing are grounded mainly in Coventry's official Data Science page; role labels and milestone stages are system syntheses.",
+    "rolesCn": ["数据分析师", "数据科学岗位", "机器学习支持岗位", "商业智能分析岗位", "行业分析与研究岗位"],
+    "rolesEn": ["Data Analyst", "Data Science Roles", "Machine Learning Support Roles", "Business Intelligence Analyst Roles", "Sector Analysis and Research Roles"],
+    "industriesCn": ["金融与商业分析", "医疗健康数据", "技术与平台分析", "研究与政策数据"],
+    "industriesEn": ["Finance and business analytics", "Healthcare data", "Technology and platform analytics", "Research and policy data"],
+    "skillsCn": ["统计与建模", "编程与数据处理", "机器学习基础", "分析结果解释与沟通"],
+    "skillsEn": ["Statistics and modelling", "Programming and data handling", "Machine learning foundations", "Interpreting and communicating analytical results"],
+    "sources": [
+      {
+        "titleCn": "考文垂大学数据科学本硕连读/本科（荣誉）课程页",
+        "titleEn": "Coventry University Data Science MSci/BSc (Hons)",
+        "url": "https://www.coventry.ac.uk/course-structure/ug/eec/data-science-mscibsc/"
+      }
+    ],
+    "milestones": [
+      {
+        "stageCn": "0-2 年",
+        "stageEn": "0-2 years",
+        "titleCn": "先把数学、统计和编程打牢",
+        "titleEn": "Strengthen mathematics, statistics, and programming first",
+        "bodyCn": "这条路径早期最重要的是把数学、统计和编程能力同步打牢，因为它们共同决定你后续建模和分析的深度。",
+        "bodyEn": "The first priority on this route is to build mathematics, statistics, and programming together, because they jointly determine how far you can go in modelling and analysis."
+      },
+      {
+        "stageCn": "2-4 年",
+        "stageEn": "2-4 years",
+        "titleCn": "进入真实数据场景",
+        "titleEn": "Move into real data-driven contexts",
+        "bodyCn": "中段应尽量让自己进入真实数据集、案例分析或行业项目，把模型和分析结论转成可解释的业务或研究价值。",
+        "bodyEn": "In the middle stage, aim to work with real datasets, case studies, or industry projects so your models and analysis become explainable value in business or research settings."
+      },
+      {
+        "stageCn": "4 年以后",
+        "stageEn": "After year 4",
+        "titleCn": "向数据科学或高级分析深化",
+        "titleEn": "Deepen into data science or advanced analytics",
+        "bodyCn": "后续可以继续向数据科学、机器学习、行业分析或数据治理方向发展。",
+        "bodyEn": "Later progression can deepen into data science, machine learning, sector-focused analytics, or data-governance work."
+      }
+    ]
+  },
+  {
+    "routeId": "cyber-route",
+    "subject": "Computer Science",
+    "headlineCn": "当前推荐更接近网络安全路径，就业出口更直接指向渗透测试、数字取证与网络安全岗位。",
+    "headlineEn": "The current recommendation is closer to the cyber-security route, pointing more directly toward penetration testing, digital forensics, and network-security careers.",
+    "overviewCn": "这条路径主要参考考文垂 Ethical Hacking and Cyber Security MSci/BSc (Hons) 官方课程页。官网强调 threats to computer systems、investigations and reporting、security-related project work，并给出 penetration testing、digital forensics、network security，以及部分 software development 的毕业去向，因此页面会把这条推荐理解为更明确的安全技术路线。",
+    "overviewEn": "This route mainly references Coventry's official Ethical Hacking and Cyber Security MSci/BSc (Hons) page. The course highlights threats to computer systems, investigation and reporting procedures, and security-related project work, and cites graduate destinations in penetration testing, digital forensics, network security, and some software development, so the current recommendation is treated as a more clearly security-oriented pathway.",
+    "basisCn": "岗位和能力重点主要依据考文垂 Ethical Hacking and Cyber Security 官方课程页；行业分组和发展阶段为系统归纳。",
+    "basisEn": "Role and skill emphasis is grounded mainly in Coventry's official Ethical Hacking and Cyber Security page; industry groupings and milestone stages are system syntheses.",
+    "rolesCn": ["渗透测试岗位", "数字取证岗位", "网络安全分析岗位", "安全调查与报告岗位", "安全相关软件开发岗位"],
+    "rolesEn": ["Penetration Testing Roles", "Digital Forensics Roles", "Network Security Analyst Roles", "Security Investigation and Reporting Roles", "Security-related Software Development Roles"],
+    "industriesCn": ["网络安全服务", "公共部门与关键基础设施", "大型机构安全团队", "安全研发与技术支持"],
+    "industriesEn": ["Cyber-security services", "Public sector and critical infrastructure", "Security teams in large organisations", "Security R&D and technical support"],
+    "skillsCn": ["威胁识别与分类", "安全调查和证据报告", "安全项目研究与问题求解", "网络与系统安全实践"],
+    "skillsEn": ["Threat identification and categorisation", "Security investigation and evidence reporting", "Security project research and problem solving", "Network and systems security practice"],
+    "sources": [
+      {
+        "titleCn": "考文垂大学道德黑客与网络安全本硕连读/本科（荣誉）课程页",
+        "titleEn": "Coventry University Ethical Hacking and Cyber Security MSci/BSc (Hons)",
+        "url": "https://www.coventry.ac.uk/course-structure/ug/eec/ethical-hacking-and-cybersecurity-bsc/?term=2025-26"
+      }
+    ],
+    "milestones": [
+      {
+        "stageCn": "0-2 年",
+        "stageEn": "0-2 years",
+        "titleCn": "先把网络和系统安全基础学扎实",
+        "titleEn": "Build strong foundations in networks and system security",
+        "bodyCn": "早期重点是把网络、系统和安全基础打扎实，因为后续无论偏攻防、取证还是安全开发都依赖这些底层理解。",
+        "bodyEn": "The early stage should build strong foundations in networks, systems, and security because later work in offensive security, forensics, or secure development depends on that base."
+      },
+      {
+        "stageCn": "2-4 年",
+        "stageEn": "2-4 years",
+        "titleCn": "把安全技能做成可验证案例",
+        "titleEn": "Turn security skills into verifiable evidence",
+        "bodyCn": "中段更适合通过实验室、项目或竞赛把安全调查、分析与报告能力做成真实证据。",
+        "bodyEn": "In the middle stage, labs, projects, or competitions should be used to turn investigation, analysis, and reporting skills into concrete evidence of capability."
+      },
+      {
+        "stageCn": "4 年以后",
+        "stageEn": "After year 4",
+        "titleCn": "向安全专岗或安全研发深化",
+        "titleEn": "Deepen into specialist security or security engineering work",
+        "bodyCn": "后续可以继续向渗透测试、数字取证、网络安全分析或更偏工程化的安全开发方向细化。",
+        "bodyEn": "Later progression can specialise further into penetration testing, digital forensics, network-security analysis, or more engineering-led security development."
+      }
+    ]
+  },
+  {
+    "routeId": "analytics-route",
+    "subject": "Business Analytics",
+    "headlineCn": "当前推荐更接近商业分析路径，就业出口更偏向数据驱动业务岗位与决策支持。",
+    "headlineEn": "The current recommendation is closer to the Business Analytics route, pointing more directly toward data-driven business roles and decision-support work.",
+    "overviewCn": "这条路径主要参考考文垂 Business Analytics and Management BSc (Hons) 官方课程页。官网把 data analyst、business analyst、analyst consultant、business modelling、marketing management 等岗位作为典型出口，因此系统会把当前推荐更明确地映射到分析、运营、营销和管理支持类岗位。",
+    "overviewEn": "This route mainly references Coventry's official Business Analytics and Management BSc (Hons) page. The official careers section names roles such as data analyst, business analyst, analyst consultant, business modelling, and marketing management, so the current recommendation is mapped more explicitly toward analytics, operations, marketing, and management-support careers.",
+    "basisCn": "岗位示例主要来自考文垂 Business Analytics and Management 官方课程页；行业分组和阶段路线为系统归纳。",
+    "basisEn": "Role examples come mainly from Coventry's official Business Analytics and Management page; industry groupings and milestone stages are system syntheses.",
+    "rolesCn": ["商业分析师", "数据分析师", "分析顾问", "市场分析岗位", "业务建模与决策支持岗位"],
+    "rolesEn": ["Business Analyst", "Data Analyst", "Analyst Consultant", "Marketing Analysis Roles", "Business Modelling and Decision-support Roles"],
+    "industriesCn": ["零售与电商", "咨询与业务优化", "金融与商业服务", "运营与供应链"],
+    "industriesEn": ["Retail and e-commerce", "Consulting and business optimisation", "Finance and business services", "Operations and supply chain"],
+    "skillsCn": ["数据驱动决策", "分析工具与可视化", "业务问题拆解", "跨部门汇报与管理表达"],
+    "skillsEn": ["Data-driven decision making", "Analytics tools and visualisation", "Business problem framing", "Cross-functional reporting and management communication"],
+    "sources": [
+      {
+        "titleCn": "考文垂大学商业分析与管理本科（荣誉）课程页",
+        "titleEn": "Coventry University Business Analytics and Management BSc (Hons)",
+        "url": "https://www.coventry.ac.uk/course-structure/ug/cbl/business-analytics-management/"
+      }
+    ],
+    "milestones": [
+      {
+        "stageCn": "0-2 年",
+        "stageEn": "0-2 years",
+        "titleCn": "先把数据工具和业务语境一起搭起来",
+        "titleEn": "Build data tools and business context together first",
+        "bodyCn": "这条路径早期最重要的不是只会做分析，而是能把分析放进真实业务问题里理解。",
+        "bodyEn": "Early on, this route values not just doing analysis, but understanding how to place analysis inside real business problems."
+      },
+      {
+        "stageCn": "2-4 年",
+        "stageEn": "2-4 years",
+        "titleCn": "进入面向决策的分析场景",
+        "titleEn": "Move into analysis tied to decision making",
+        "bodyCn": "中段更适合进入营销、运营、零售或供应链等业务场景，让分析结果真正支撑团队决策。",
+        "bodyEn": "The middle stage is best used to enter business contexts such as marketing, operations, retail, or supply chain so your analysis clearly supports decisions."
+      },
+      {
+        "stageCn": "4 年以后",
+        "stageEn": "After year 4",
+        "titleCn": "向高级分析或业务管理方向分化",
+        "titleEn": "Branch into advanced analytics or business-management directions",
+        "bodyCn": "后续可以向高级分析、咨询、运营管理或更偏策略的岗位继续分化。",
+        "bodyEn": "Later progression can branch into advanced analytics, consulting, operations management, or more strategy-facing roles."
+      }
+    ]
+  },
+  {
+    "routeId": "mechanical-route",
+    "subject": "Engineering",
+    "headlineCn": "当前推荐更接近机械工程路径，岗位画像更偏向设计、制造、验证与工程协同。",
+    "headlineEn": "The current recommendation is closer to the Mechanical Engineering route, with a stronger profile in design, manufacturing, validation, and engineering coordination.",
+    "overviewCn": "这条路径主要参考考文垂 Mechanical Engineering MEng/BEng (Hons) 官方课程页。官网强调 design、build、improve mechanical systems，以及 aerospace、automotive、manufacturing 等产业场景，同时在 careers and opportunities 中强调研究、团队协作、工程沟通和管理理解，因此页面会把这条推荐映射到更典型的机械与制造工程岗位。",
+    "overviewEn": "This route mainly references Coventry's official Mechanical Engineering MEng/BEng (Hons) page. The course emphasises designing, building, and improving mechanical systems across sectors such as aerospace, automotive, and manufacturing, and its careers section highlights research ability, teamwork, engineering communication, and management understanding, so the current recommendation is mapped toward more typical mechanical and manufacturing engineering roles.",
+    "basisCn": "行业与能力重点主要依据考文垂 Mechanical Engineering 官方课程页；岗位名称和阶段路线为系统归纳。",
+    "basisEn": "Sector and skills emphasis is grounded mainly in Coventry's official Mechanical Engineering page; role labels and milestone stages are system syntheses.",
+    "rolesCn": ["机械设计岗位", "制造工程岗位", "测试与验证岗位", "工程项目支持岗位", "工程咨询支持岗位"],
+    "rolesEn": ["Mechanical Design Roles", "Manufacturing Engineering Roles", "Testing and Validation Roles", "Engineering Project-support Roles", "Engineering Consulting-support Roles"],
+    "industriesCn": ["航空航天", "汽车与交通装备", "制造与设备系统", "工程咨询与技术服务"],
+    "industriesEn": ["Aerospace", "Automotive and transport equipment", "Manufacturing and equipment systems", "Engineering consulting and technical services"],
+    "skillsCn": ["工程分析与问题求解", "设计与实验验证", "工程沟通与报告表达", "团队协作与项目执行"],
+    "skillsEn": ["Engineering analysis and problem solving", "Design and experimental validation", "Engineering communication and reporting", "Team collaboration and project execution"],
+    "sources": [
+      {
+        "titleCn": "考文垂大学机械工程本硕连读/本科（荣誉）课程页",
+        "titleEn": "Coventry University Mechanical Engineering MEng/BEng (Hons)",
+        "url": "https://www.coventry.ac.uk/course-structure/ug/eec/mechanical-engineering-mengbeng-hons/"
+      }
+    ],
+    "milestones": [
+      {
+        "stageCn": "0-2 年",
+        "stageEn": "0-2 years",
+        "titleCn": "先把工程基础和设计工具吃透",
+        "titleEn": "Master engineering fundamentals and design tools first",
+        "bodyCn": "早期应优先把工程计算、设计理解和实验能力打牢，因为机械路线高度依赖这些基础。",
+        "bodyEn": "The early stage should focus on engineering calculations, design understanding, and experimental ability because this route depends heavily on those fundamentals."
+      },
+      {
+        "stageCn": "2-4 年",
+        "stageEn": "2-4 years",
+        "titleCn": "把课程训练转成产业场景经验",
+        "titleEn": "Turn coursework into industry-facing experience",
+        "bodyCn": "中段更适合通过项目或实习进入制造、测试或设备系统场景，形成真实工程协作证据。",
+        "bodyEn": "In the middle stage, projects or placements should move you into manufacturing, testing, or equipment-system contexts and create evidence of real engineering collaboration."
+      },
+      {
+        "stageCn": "4 年以后",
+        "stageEn": "After year 4",
+        "titleCn": "向专业工程岗位进一步细化",
+        "titleEn": "Refine into more specialised engineering work",
+        "bodyCn": "后续可以向设计、验证、制造优化或工程管理支持等方向继续细分。",
+        "bodyEn": "Later progression can specialise further into design, validation, manufacturing optimisation, or engineering-management support."
+      }
+    ]
+  },
+  {
+    "routeId": "civil-route",
+    "subject": "Engineering",
+    "headlineCn": "当前推荐更接近土木工程路径，就业画像更偏向基础设施、可持续建造与工程咨询。",
+    "headlineEn": "The current recommendation is closer to the Civil Engineering route, with a stronger profile in infrastructure, sustainable construction, and engineering consultancy.",
+    "overviewCn": "这条路径主要参考考文垂 Civil Engineering BSc/BEng 官方课程页。官网把 infrastructure、sustainability 和 consultancy 作为典型出口，并强调与其他 construction disciplines 协作、面向不同受众沟通工程方案以及理解 client 与 stakeholder 需求，因此系统会把这条推荐理解为更偏基础设施和工程协同的路线。",
+    "overviewEn": "This route mainly references Coventry's official Civil Engineering BSc/BEng pages. The official pages frame infrastructure, sustainability, and consultancy as typical directions and emphasise collaboration with other construction disciplines, communicating engineering proposals to different audiences, and understanding client and stakeholder demands, so the current recommendation is treated as more infrastructure- and coordination-oriented.",
+    "basisCn": "岗位与能力重点主要依据考文垂 Civil Engineering 官方课程页；行业分组和阶段路线为系统归纳。",
+    "basisEn": "Role and skill emphasis is grounded mainly in Coventry's official Civil Engineering pages; industry groupings and milestone stages are system syntheses.",
+    "rolesCn": ["土木设计岗位", "基础设施项目岗位", "工程咨询支持岗位", "施工与协调岗位", "可持续建造方向"],
+    "rolesEn": ["Civil Design Roles", "Infrastructure Project Roles", "Engineering Consulting-support Roles", "Construction and Coordination Roles", "Sustainable Construction Roles"],
+    "industriesCn": ["基础设施与建设", "工程咨询", "可持续城市与环境项目", "公共工程与业主单位"],
+    "industriesEn": ["Infrastructure and construction", "Engineering consultancy", "Sustainable urban and environmental projects", "Public works and client organisations"],
+    "skillsCn": ["跨专业协作", "设计方案沟通", "利益相关方理解与协调", "可持续工程问题求解"],
+    "skillsEn": ["Cross-disciplinary collaboration", "Communicating design proposals", "Stakeholder understanding and coordination", "Sustainable engineering problem solving"],
+    "sources": [
+      {
+        "titleCn": "考文垂大学土木工程本科（荣誉）课程页",
+        "titleEn": "Coventry University Civil Engineering BSc (Hons)",
+        "url": "https://www.coventry.ac.uk/course-structure/ug/eec/civil-engineering-bsc/"
+      },
+      {
+        "titleCn": "考文垂大学土木工程本硕连读/本科（荣誉）课程页",
+        "titleEn": "Coventry University Civil Engineering MEng/BEng (Hons)",
+        "url": "https://www.coventry.ac.uk/course-structure/ug/eec/civil-engineering-mengbeng/"
+      }
+    ],
+    "milestones": [
+      {
+        "stageCn": "0-2 年",
+        "stageEn": "0-2 years",
+        "titleCn": "先建立工程与建造语言",
+        "titleEn": "Build the language of engineering and construction first",
+        "bodyCn": "早期重点是把工程基础、设计逻辑和建造语境建立起来，因为这条路径很强调与不同工程角色协作。",
+        "bodyEn": "The early stage should build engineering fundamentals, design logic, and construction context because this route relies heavily on collaboration across engineering roles."
+      },
+      {
+        "stageCn": "2-4 年",
+        "stageEn": "2-4 years",
+        "titleCn": "进入真实项目和可持续场景",
+        "titleEn": "Move into real projects and sustainability contexts",
+        "bodyCn": "中段更适合通过项目、实习或案例进入基础设施和可持续建设场景，把方案表达和协同能力做成真实经历。",
+        "bodyEn": "In the middle stage, projects, placements, or case work should move you into infrastructure and sustainability settings so proposal communication and coordination become real evidence."
+      },
+      {
+        "stageCn": "4 年以后",
+        "stageEn": "After year 4",
+        "titleCn": "向咨询、项目或专业设计方向发展",
+        "titleEn": "Develop toward consultancy, project, or specialist design roles",
+        "bodyCn": "后续可以继续向咨询、项目支持、施工协调或更专业的土木设计方向发展。",
+        "bodyEn": "Later progression can move toward consultancy, project support, construction coordination, or more specialised civil-design work."
+      }
+    ]
+  },
+  {
+    "routeId": "foundation-route",
+    "subject": "Computer Science",
+    "headlineCn": "当前推荐是计算机方向预科路径，就业页更适合看作长期发展导向，而不是即时就业出口。",
+    "headlineEn": "The current recommendation is a computing foundation route, so the employment view should be read as a long-term development direction rather than an immediate job exit.",
+    "overviewCn": "这条路径主要参考考文垂 Foundation Study 页面，并结合计算机主课程页理解长期去向。官网明确说明 foundation year 是为不满足直接入学条件、需要重建学术基础或转换方向的学生准备的过渡年，重点在于 confidence、skills 和 subject knowledge；顺利完成后再进入正式学位课程。因此这页会把预科路径理解为通向后续软件、数据、AI 和数字服务岗位的准备阶段。",
+    "overviewEn": "This route mainly references Coventry's Foundation Study page together with the long-term progression shown on the core computing course pages. The official foundation guidance states that the foundation year is designed for students who do not yet meet direct entry requirements, need to rebuild academic confidence, or are changing direction, with emphasis on confidence, skills, and subject knowledge before moving into the main degree. For that reason, this page treats the route as preparation for later software, data, AI, and digital-service careers rather than an immediate employment exit.",
+    "basisCn": "预科阶段定位主要依据考文垂 Foundation Study 官方页面；长期岗位方向结合计算机课程页做归纳。",
+    "basisEn": "The positioning of the foundation stage is grounded mainly in Coventry's official Foundation Study page; longer-term job directions are synthesised with the computing course pages.",
+    "rolesCn": ["后续可衔接软件开发岗位", "后续可衔接数据分析支持岗位", "后续可衔接 IT 与数字服务岗位", "后续可衔接网络与基础设施岗位"],
+    "rolesEn": ["Later progression into software development roles", "Later progression into data-analysis support roles", "Later progression into IT and digital-service roles", "Later progression into network and infrastructure roles"],
+    "industriesCn": ["计算机相关学位过渡阶段", "数字技术学习准备", "后续软件与数据行业入口", "数字服务与平台团队"],
+    "industriesEn": ["Pre-degree transition in computing", "Preparation for digital-technology study", "Entry toward later software and data sectors", "Digital-service and platform teams"],
+    "skillsCn": ["学术基础与学习方法", "数字素养与基础编程准备", "学科信心重建", "进入正课前的时间规划"],
+    "skillsEn": ["Academic foundations and study methods", "Digital literacy and early programming preparation", "Rebuilding subject confidence", "Time planning before degree entry"],
+    "sources": [
+      {
+        "titleCn": "考文垂大学 Foundation Study 页面",
+        "titleEn": "Coventry University Foundation Study",
+        "url": "https://www.coventry.ac.uk/study-at-coventry/undergraduate-study/foundation-study/"
+      },
+      {
+        "titleCn": "考文垂大学计算机科学本硕连读/本科（荣誉）课程页",
+        "titleEn": "Coventry University Computer Science MSci/BSc (Hons)",
+        "url": "https://www.coventry.ac.uk/course-structure/ug/eec/computer-science-mscibsc-hons/"
+      }
+    ],
+    "milestones": [
+      {
+        "stageCn": "预科阶段",
+        "stageEn": "Foundation stage",
+        "titleCn": "先把进入正课的基础打稳",
+        "titleEn": "Stabilise the foundations needed for degree entry",
+        "bodyCn": "当前最重要的目标不是直接对应岗位，而是把学术基础、学习习惯和学科信心打稳，确保能顺利进入正课。",
+        "bodyEn": "The immediate priority is not direct job alignment, but building the academic base, study habits, and subject confidence needed to progress successfully into the main degree."
+      },
+      {
+        "stageCn": "进入正课后",
+        "stageEn": "After progressing to the main degree",
+        "titleCn": "开始建立计算机方向的项目证据",
+        "titleEn": "Start building computing project evidence",
+        "bodyCn": "进入正式学位后，应尽快把编程、系统或数据相关课程转成项目成果，形成后续就业的第一批证据。",
+        "bodyEn": "After entering the main degree, you should quickly turn programming, systems, or data study into project output that becomes your first employability evidence."
+      },
+      {
+        "stageCn": "长期",
+        "stageEn": "Long term",
+        "titleCn": "再向软件、数据或 AI 方向收敛",
+        "titleEn": "Then narrow toward software, data, or AI",
+        "bodyCn": "后续再根据正课表现和兴趣，向软件、数据、AI 或数字基础设施方向继续收敛。",
+        "bodyEn": "Later, you can narrow further toward software, data, AI, or digital infrastructure based on your performance and interests in the main degree."
+      }
+    ]
+  },
+  {
+    "routeId": "engineering-foundation-route",
+    "subject": "Engineering",
+    "headlineCn": "当前推荐是工程方向预科路径，就业页更适合展示长期工程发展方向，而不是即时岗位出口。",
+    "headlineEn": "The current recommendation is an engineering foundation route, so the employment view is better treated as a long-term engineering direction rather than an immediate job exit.",
+    "overviewCn": "这条路径主要参考考文垂 Foundation Study 页面，并结合工程课程页理解长期去向。官网明确说明 foundation year 面向暂时不满足直接入学条件、需要重建学习基础或转换方向的学生；完成后再进入正式工程课程。因此这页会把当前推荐理解为进入机械、土木、制造或基础设施方向的前置阶段。",
+    "overviewEn": "This route mainly references Coventry's Foundation Study page together with the long-term progression shown on Coventry's engineering course pages. The official foundation guidance explains that the foundation year is for students who do not yet meet direct entry requirements, need to rebuild academic foundations, or are changing direction before progressing into the full engineering degree. This page therefore treats the current recommendation as a preparatory stage for later mechanical, civil, manufacturing, or infrastructure pathways.",
+    "basisCn": "预科阶段定位主要依据考文垂 Foundation Study 官方页面；长期工程出口结合机械和土木课程页做归纳。",
+    "basisEn": "The positioning of the foundation stage is grounded mainly in Coventry's official Foundation Study page; longer-term engineering directions are synthesised from the mechanical and civil engineering course pages.",
+    "rolesCn": ["后续可衔接机械设计岗位", "后续可衔接制造与测试岗位", "后续可衔接基础设施工程岗位", "后续可衔接工程项目支持岗位"],
+    "rolesEn": ["Later progression into mechanical design roles", "Later progression into manufacturing and testing roles", "Later progression into infrastructure engineering roles", "Later progression into engineering project-support roles"],
+    "industriesCn": ["工程学位过渡阶段", "制造与设备系统", "基础设施与建设", "工程咨询与项目团队"],
+    "industriesEn": ["Pre-degree engineering transition", "Manufacturing and equipment systems", "Infrastructure and construction", "Engineering consultancy and project teams"],
+    "skillsCn": ["数学与工程学习基础", "学术准备与时间规划", "工程问题理解", "进入正课前的协作与沟通基础"],
+    "skillsEn": ["Mathematical and engineering study foundations", "Academic preparation and time planning", "Understanding engineering problems", "Early collaboration and communication before degree entry"],
+    "sources": [
+      {
+        "titleCn": "考文垂大学 Foundation Study 页面",
+        "titleEn": "Coventry University Foundation Study",
+        "url": "https://www.coventry.ac.uk/study-at-coventry/undergraduate-study/foundation-study/"
+      },
+      {
+        "titleCn": "考文垂大学机械工程本硕连读/本科（荣誉）课程页",
+        "titleEn": "Coventry University Mechanical Engineering MEng/BEng (Hons)",
+        "url": "https://www.coventry.ac.uk/course-structure/ug/eec/mechanical-engineering-mengbeng-hons/"
+      },
+      {
+        "titleCn": "考文垂大学土木工程本硕连读/本科（荣誉）课程页",
+        "titleEn": "Coventry University Civil Engineering MEng/BEng (Hons)",
+        "url": "https://www.coventry.ac.uk/course-structure/ug/eec/civil-engineering-mengbeng/"
+      }
+    ],
+    "milestones": [
+      {
+        "stageCn": "预科阶段",
+        "stageEn": "Foundation stage",
+        "titleCn": "先把工程入门基础稳住",
+        "titleEn": "Stabilise the foundations for engineering entry",
+        "bodyCn": "当前更重要的是把数学、学习习惯和基础工程理解打稳，为进入正式工程课程做准备。",
+        "bodyEn": "At this stage, the priority is to stabilise mathematics, study habits, and basic engineering understanding before progressing into the full engineering degree."
+      },
+      {
+        "stageCn": "进入正课后",
+        "stageEn": "After progressing to the main degree",
+        "titleCn": "开始积累设计或项目证据",
+        "titleEn": "Start building design or project evidence",
+        "bodyCn": "进入正式课程后，应尽快通过实验、设计作业或项目协作形成第一批工程能力证据。",
+        "bodyEn": "After progressing into the main degree, you should build your first evidence of engineering ability through labs, design work, or project collaboration."
+      },
+      {
+        "stageCn": "长期",
+        "stageEn": "Long term",
+        "titleCn": "再向机械、制造或基础设施方向收敛",
+        "titleEn": "Then narrow toward mechanical, manufacturing, or infrastructure work",
+        "bodyCn": "后续再根据正课表现与兴趣，向机械、制造、测试、基础设施或工程咨询方向细化。",
+        "bodyEn": "Later, you can refine further into mechanical, manufacturing, testing, infrastructure, or engineering-consultancy directions based on your performance and interests in the main degree."
+      }
+    ]
+  },
+  {
+    "routeId": "health-route",
+    "subject": "Health Sciences",
+    "headlineCn": "当前推荐更接近数字健康与健康信息化路径，就业画像更偏向健康数据、数字健康项目和服务改进。",
+    "headlineEn": "The current recommendation is closer to a digital-health and health-informatics route, with a stronger profile in health data, digital-health projects, and service improvement.",
+    "overviewCn": "这条路径主要依据考文垂健康与社区福祉研究页面、Digital Health Interventions 页面，以及考文垂近期 Health Informatics 研究输出来构建。公开来源更强调 digital health、AI、wearables、telehealth、clinical decision support 和 patient care，而不是单一临床岗位，因此系统会把这条推荐映射到健康数据分析、数字健康项目支持、临床信息化协同和服务改进类岗位。",
+    "overviewEn": "This route is built mainly from Coventry's Health and Community Wellbeing research page, its Digital Health Interventions page, and recent Coventry health-informatics research outputs. Those public sources emphasise digital health, AI, wearables, telehealth, clinical decision support, and patient care rather than a single frontline clinical profession, so the current recommendation is mapped toward health-data analysis, digital-health project support, clinical-informatics collaboration, and service-improvement work.",
+    "basisCn": "当前未使用到考文垂公开的独立本科 Health Informatics 课程页；该画像主要依据考文垂官方研究页面与健康信息化研究输出做归纳，因此更适合作为“数字健康方向参考”，不是单一执业岗位清单。",
+    "basisEn": "No standalone public Coventry undergraduate Health Informatics course page was used here; this profile is synthesised mainly from official Coventry research pages and health-informatics research outputs, so it should be read as a digital-health direction guide rather than a single-profession job list.",
+    "rolesCn": ["健康数据分析支持岗位", "数字健康项目协同岗位", "临床信息化支持岗位", "人群健康数据与研究支持岗位", "健康服务改进岗位"],
+    "rolesEn": ["Health-data analysis support roles", "Digital-health project coordination roles", "Clinical-informatics support roles", "Population-health data and research-support roles", "Health-service improvement roles"],
+    "industriesCn": ["NHS 与医疗服务数字化", "公共健康与社区健康项目", "健康科技与远程健康服务", "健康研究与数据支持"],
+    "industriesEn": ["NHS and healthcare digital transformation", "Public-health and community-health programmes", "Health technology and remote-health services", "Health research and data support"],
+    "skillsCn": ["健康数据理解与解释", "数字健康工具与平台协作", "患者与服务场景沟通", "隐私、伦理与健康信息治理意识"],
+    "skillsEn": ["Understanding and interpreting health data", "Working with digital-health tools and platforms", "Communication across patient and service contexts", "Awareness of privacy, ethics, and health-information governance"],
+    "sources": [
+      {
+        "titleCn": "考文垂大学健康与社区福祉研究页面",
+        "titleEn": "Coventry University Health and Community Wellbeing Research",
+        "url": "https://www.coventry.ac.uk/research/about-us/health-community-wellbeing-research/"
+      },
+      {
+        "titleCn": "考文垂大学 Digital Health Interventions 页面",
+        "titleEn": "Coventry University Digital Health Interventions",
+        "url": "https://www.coventry.ac.uk/research/areas-of-research/centre-for-intelligent-healthcare/our-research/behaviour-and-implementation-science/"
+      },
+      {
+        "titleCn": "考文垂大学健康信息化 AI 研究输出",
+        "titleEn": "Coventry University Recent Advances in AI and GenAI for Health Informatics",
+        "url": "https://pureportal.coventry.ac.uk/en/publications/recent-advances-in-ai-and-genai-for-health-informatics/"
+      }
+    ],
+    "milestones": [
+      {
+        "stageCn": "0-2 年",
+        "stageEn": "0-2 years",
+        "titleCn": "先把健康场景和数据思维建立起来",
+        "titleEn": "Build health-context understanding and data thinking first",
+        "bodyCn": "这条路径早期更重要的是理解健康服务场景、数据类型和用户需求，而不是只把它当成纯技术路线。",
+        "bodyEn": "Early on, this route is less about treating the pathway as purely technical and more about understanding health-service contexts, data types, and user needs."
+      },
+      {
+        "stageCn": "2-4 年",
+        "stageEn": "2-4 years",
+        "titleCn": "把数字健康或研究协作做成真实经历",
+        "titleEn": "Turn digital-health or research collaboration into real experience",
+        "bodyCn": "中段最好通过数字健康项目、研究协作或服务改进案例，把健康信息化能力做成可验证经历。",
+        "bodyEn": "The middle stage is best used to turn digital-health projects, research collaboration, or service-improvement work into verifiable evidence of health-informatics capability."
+      },
+      {
+        "stageCn": "4 年以后",
+        "stageEn": "After year 4",
+        "titleCn": "向健康数据、数字健康或服务改进深化",
+        "titleEn": "Deepen into health data, digital health, or service improvement",
+        "bodyCn": "后续可以继续向健康数据分析、数字健康实施、临床信息化协同或服务改进方向细化。",
+        "bodyEn": "Later progression can specialise further into health-data analysis, digital-health implementation, clinical-informatics collaboration, or service-improvement work."
+      }
+    ]
+  },
+  {
+    "routeId": "topup-route",
+    "subject": "Computer Science",
+    "headlineCn": "当前推荐更接近计算机 Top-up 路径，就业画像更偏向已有基础上的能力抬升与快速衔接岗位。",
+    "headlineEn": "The current recommendation is closer to a computing top-up route, with stronger emphasis on upgrading existing foundations and moving more quickly toward job-ready roles.",
+    "overviewCn": "这条路径主要参考考文垂当前公开的 Informatics BSc (Hons) top-up 页面，作为你数据模型中 `Computing top-up` 的最近似公开对照。官网强调 cloud computing、rapid application development、cyber security、professional skills，以及毕业后可进入 cyber security、data science、mobile application development 或继续深造，因此系统会把这条推荐理解为适合已有计算机基础、希望快速完成荣誉学位并转向岗位的路线。",
+    "overviewEn": "This route mainly references Coventry's current public Informatics BSc (Hons) top-up page as the closest public counterpart to the local `Computing top-up` route in your data model. The page highlights cloud computing, rapid application development, cyber security, professional skills, and progression into cyber security, data science, mobile application development, or further study, so the current recommendation is treated as a route for learners with existing computing foundations who want to complete an honours degree and move toward roles more quickly.",
+    "basisCn": "你的本地 programme 名称是 `Computing Top-up`，而公开对照使用的是考文垂当前 `Informatics top-up` 页面；岗位与技能重点主要依据该官方页面做映射。",
+    "basisEn": "The local programme in your data model is named `Computing Top-up`, while the public reference used here is Coventry's current `Informatics top-up` page; role and skills emphasis is mapped mainly from that official source.",
+    "rolesCn": ["网络安全岗位", "数据科学支持岗位", "移动应用开发岗位", "云与 Web 应用开发岗位", "继续深造衔接岗位"],
+    "rolesEn": ["Cyber-security roles", "Data-science support roles", "Mobile application development roles", "Cloud and web application development roles", "Further-study transition pathways"],
+    "industriesCn": ["软件与应用开发", "网络安全服务", "数据与智能技术", "继续升学与专业化发展"],
+    "industriesEn": ["Software and application development", "Cyber-security services", "Data and intelligent technologies", "Further study and professional specialisation"],
+    "skillsCn": ["已有计算机基础整合提升", "快速应用开发与系统实现", "专业、法律与伦理框架", "独立与团队项目交付"],
+    "skillsEn": ["Integrating and upgrading existing computing foundations", "Rapid application development and systems implementation", "Professional, legal, and ethical practice", "Independent and team-based project delivery"],
+    "sources": [
+      {
+        "titleCn": "考文垂大学 Informatics Top-up 课程页",
+        "titleEn": "Coventry University Informatics BSc (Hons) top-up",
+        "url": "https://www.coventry.ac.uk/course-structure/ug/top-up/informatics-bsc-hons-top-up2/?term=2026-27"
+      }
+    ],
+    "milestones": [
+      {
+        "stageCn": "当前阶段",
+        "stageEn": "Current stage",
+        "titleCn": "把已有基础尽快转成荣誉学位层级能力",
+        "titleEn": "Convert existing foundations into honours-level capability quickly",
+        "bodyCn": "这条路径的关键不是重新从零开始，而是把已有计算机基础迅速提升到更完整、更专业的交付能力。",
+        "bodyEn": "The key on this route is not starting again from zero, but rapidly turning your existing computing base into more complete and professional delivery capability."
+      },
+      {
+        "stageCn": "1-2 年",
+        "stageEn": "1-2 years",
+        "titleCn": "用项目证明你能独立完成更复杂系统",
+        "titleEn": "Use projects to prove you can complete more complex systems independently",
+        "bodyCn": "中段最好把 Web、云、数据或安全方向的项目做成独立成果，体现 top-up 学习后的能力跃升。",
+        "bodyEn": "In the middle stage, projects in web, cloud, data, or security should become independent deliverables that demonstrate the jump in capability created by top-up study."
+      },
+      {
+        "stageCn": "长期",
+        "stageEn": "Long term",
+        "titleCn": "再向安全、数据或应用开发细分",
+        "titleEn": "Then specialise into security, data, or application development",
+        "bodyCn": "后续可以根据项目积累和兴趣继续向网络安全、数据科学、移动应用或更高层次学习方向细化。",
+        "bodyEn": "Later, you can specialise further into cyber security, data science, mobile applications, or higher-level study based on your project record and interests."
+      }
+    ]
+  },
+  {
+    "routeId": "transfer-route",
+    "subject": "Engineering",
+    "headlineCn": "当前推荐更接近工程学转入路径，就业页更适合展示中长期工程发展方向，而不是即时岗位出口。",
+    "headlineEn": "The current recommendation is closer to an engineering transfer route, so the employment view is better read as a medium- to long-term engineering direction rather than an immediate job exit.",
+    "overviewCn": "这条路径主要依据考文垂官方 `Options for transferring` 页面，以及 School of Engineering 页面来构建。公开说明强调转学通常更适用于相同或相近课程、需要确认学分承接和后续学业衔接；工程学院页面则强调 sustainability、transport、smart cities、innovation 和 professional skills。因此系统会把这条推荐理解为“先稳定转入，再进入更具体工程方向”的中转型路线。",
+    "overviewEn": "This route is built mainly from Coventry's official `Options for transferring` page together with the School of Engineering page. The transfer guidance explains that credit transfer works best into the same or a similar course and requires careful progression planning, while the engineering school page emphasises sustainability, transport, smart cities, innovation, and professional skills. For that reason, the system treats this recommendation as a transition route where academic alignment comes first and more specific engineering career direction comes next.",
+    "basisCn": "当前未使用到考文垂公开的独立 `Engineering Transfer Route` 课程页；该画像主要依据学校官方转学说明与工程学院页面做归纳，因此更偏“过渡与收敛”而不是单一专业出口。",
+    "basisEn": "No standalone public Coventry `Engineering Transfer Route` course page was used here; this profile is synthesised mainly from the university's transfer guidance and School of Engineering page, so it is oriented more toward transition and later specialisation than a single fixed degree outcome.",
+    "rolesCn": ["后续可衔接工程设计岗位", "后续可衔接制造与系统岗位", "后续可衔接基础设施与项目岗位", "后续可衔接工程咨询支持岗位"],
+    "rolesEn": ["Later progression into engineering design roles", "Later progression into manufacturing and systems roles", "Later progression into infrastructure and project roles", "Later progression into engineering consulting-support roles"],
+    "industriesCn": ["可持续工程与交通", "制造与设备系统", "城市与基础设施", "工程项目与咨询服务"],
+    "industriesEn": ["Sustainable engineering and transport", "Manufacturing and equipment systems", "Urban and infrastructure projects", "Engineering projects and consultancy services"],
+    "skillsCn": ["学分衔接后的方向规划", "工程基础与问题求解", "跨团队协作与专业技能", "进入具体工程方向前的项目准备"],
+    "skillsEn": ["Direction planning after credit transfer", "Engineering fundamentals and problem solving", "Cross-team collaboration and professional skills", "Project preparation before entering a specific engineering specialism"],
+    "sources": [
+      {
+        "titleCn": "考文垂大学转学选项说明页面",
+        "titleEn": "Coventry University Options for transferring",
+        "url": "https://www.coventry.ac.uk/study-at-coventry/student-support/options-for-transferring/"
+      },
+      {
+        "titleCn": "考文垂大学工程学院页面",
+        "titleEn": "Coventry University School of Engineering",
+        "url": "https://www.coventry.ac.uk/study-at-coventry/colleges-and-schools/engineering-environment-and-science/engineering/"
+      }
+    ],
+    "milestones": [
+      {
+        "stageCn": "当前阶段",
+        "stageEn": "Current stage",
+        "titleCn": "先把转入后的学术衔接稳定下来",
+        "titleEn": "Stabilise academic alignment after transfer first",
+        "bodyCn": "当前最重要的是确认学分承接、课程匹配和后续学习节奏，再决定往哪个工程方向继续收敛。",
+        "bodyEn": "The immediate priority is to confirm credit transfer, course alignment, and study pace before narrowing into a more specific engineering direction."
+      },
+      {
+        "stageCn": "进入稳定学习后",
+        "stageEn": "After stabilising the new study path",
+        "titleCn": "开始积累工程项目与团队证据",
+        "titleEn": "Start building evidence through engineering projects and teamwork",
+        "bodyCn": "当转入路径稳定后，应尽快通过实验、设计作业或项目协作形成工程能力的第一批真实证据。",
+        "bodyEn": "Once the transfer pathway is stable, you should quickly build the first real evidence of engineering capability through labs, design work, or project collaboration."
+      },
+      {
+        "stageCn": "长期",
+        "stageEn": "Long term",
+        "titleCn": "再向机械、基础设施或可持续工程细化",
+        "titleEn": "Then refine toward mechanical, infrastructure, or sustainable engineering",
+        "bodyCn": "后续可以根据转入后的课程表现与兴趣，继续向机械、基础设施、制造或可持续工程方向细化。",
+        "bodyEn": "Later, based on your performance and interests after transfer, you can refine further into mechanical, infrastructure, manufacturing, or sustainable engineering pathways."
+      }
+    ]
+  }
+]

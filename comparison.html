@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>情景对比模块</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=2026.04.15.3" />
+  </head>
+  <body class="app-page comparison-page">
+    <div class="page-shell">
+      <nav class="module-nav panel">
+        <div class="brand">
+          <span class="brand-mark">PV</span>
+          <div>
+            <p class="eyebrow">模块 3<span class="en-sub">Module 3</span></p>
+            <h1>情景对比分析<span class="en-sub">Scenario Comparison Analysis</span></h1>
+          </div>
+        </div>
+        <div class="module-links">
+          <a class="ghost-button link-button" href="index.html">首页<span class="en-sub">Home</span></a>
+          <a class="ghost-button link-button" href="planner.html">输入模块<span class="en-sub">Planner</span></a>
+          <a class="ghost-button link-button" href="results.html">输出模块<span class="en-sub">Output</span></a>
+          <a class="ghost-button link-button is-active" href="comparison.html">情景对比<span class="en-sub">Comparison</span></a>
+          <a class="ghost-button link-button" href="careers.html">就业发展<span class="en-sub">Careers</span></a>
+        </div>
+      </nav>
+
+      <section class="section">
+        <div class="section-heading">
+          <p id="comparison-profile-summary"></p>
+        </div>
+
+        <div class="what-if-layout">
+          <div class="panel what-if-controls">
+            <div class="field-grid compact">
+              <label>
+                对比成绩
+                <span class="en-sub">Compare Grades</span>
+                <input id="what-if-grades" list="what-if-grade-options" placeholder="例如 ABB / DDM / 32 points" />
+                <datalist id="what-if-grade-options">
+                  <option value="ABB"></option>
+                  <option value="BBB"></option>
+                  <option value="BBC"></option>
+                  <option value="AAC"></option>
+                  <option value="AAB"></option>
+                  <option value="DDD"></option>
+                  <option value="DDM"></option>
+                  <option value="32 points"></option>
+                  <option value="34 points"></option>
+                </datalist>
+              </label>
+              <label>
+                对比英语状态
+                <span class="en-sub">Compare English</span>
+                <select id="what-if-english">
+                  <option value="IELTS pending">IELTS pending</option>
+                  <option value="IELTS 6.0 achieved">IELTS 6.0 achieved</option>
+                  <option value="IELTS 6.5 achieved">IELTS 6.5 achieved</option>
+                  <option value="Needs test">Needs test</option>
+                </select>
+              </label>
+              <label>
+                对比目标专业
+                <span class="en-sub">Compare Subject</span>
+                <select id="what-if-subject">
+                  <option value="Computer Science">Computer Science</option>
+                  <option value="Business Analytics">Business Analytics</option>
+                  <option value="Engineering">Engineering</option>
+                  <option value="Health Sciences">Health Sciences</option>
+                </select>
+              </label>
+              <label>
+                对比校区偏好
+                <span class="en-sub">Compare Campus</span>
+                <select id="what-if-campus">
+                  <option value="Main campus">Main campus</option>
+                  <option value="City campus">City campus</option>
+                  <option value="Either">Either</option>
+                </select>
+              </label>
+              <label>
+                对比学习方式
+                <span class="en-sub">Compare Study Mode</span>
+                <select id="what-if-mode">
+                  <option value="Full-time">Full-time</option>
+                  <option value="Part-time">Part-time</option>
+                  <option value="Flexible">Flexible</option>
+                </select>
+              </label>
+            </div>
+            <div class="form-actions form-actions-inline">
+              <button id="run-what-if" class="secondary-button">运行对比<span class="en-sub">Run Comparison</span></button>
+            </div>
+          </div>
+
+          <div class="panel comparison-panel">
+            <div class="panel-header">
+              <div>
+                <h3>场景差异<span class="en-sub">Scenario Diff</span></h3>
+              </div>
+            </div>
+            <div id="comparison-content" class="comparison-content empty-state">
+              请先运行对比。
+              <span class="en-sub">Run comparison to view results.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script type="module" src="comparison.js?v=2026.04.15.3"></script>
+  </body>
+</html>

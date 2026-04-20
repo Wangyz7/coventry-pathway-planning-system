@@ -1,0 +1,155 @@
+[
+  {
+    "routeId": "main-route",
+    "programmeId": "bsc-computer-science",
+    "routeType": "Year 1",
+    "routeTitle": "Computer science route",
+    "routeTitleCn": "计算机科学路径",
+    "graphX": 34,
+    "graphY": 10
+  },
+  {
+    "routeId": "alt-route",
+    "programmeId": "bsc-software-engineering",
+    "routeType": "Year 1",
+    "routeTitle": "Software engineering route",
+    "routeTitleCn": "软件工程路径",
+    "graphX": 34,
+    "graphY": 28
+  },
+  {
+    "routeId": "data-route",
+    "programmeId": "bsc-data-science",
+    "routeType": "Year 1",
+    "routeTitle": "Data science route",
+    "routeTitleCn": "数据科学路径",
+    "graphX": 34,
+    "graphY": 46
+  },
+  {
+    "routeId": "cyber-route",
+    "programmeId": "bsc-cyber-security",
+    "routeType": "Year 1",
+    "routeTitle": "Cyber security route",
+    "routeTitleCn": "网络安全路径",
+    "graphX": 34,
+    "graphY": 64
+  },
+  {
+    "routeId": "analytics-route",
+    "programmeId": "bsc-business-analytics",
+    "routeType": "Year 1",
+    "routeTitle": "Analytics pathway",
+    "routeTitleCn": "分析路径",
+    "graphX": 34,
+    "graphY": 82
+  },
+  {
+    "routeId": "mechanical-route",
+    "programmeId": "beng-mechanical-engineering",
+    "routeType": "Year 1",
+    "routeTitle": "Mechanical route",
+    "routeTitleCn": "机械工程路径",
+    "graphX": 64,
+    "graphY": 10
+  },
+  {
+    "routeId": "civil-route",
+    "programmeId": "beng-civil-engineering",
+    "routeType": "Year 1",
+    "routeTitle": "Civil route",
+    "routeTitleCn": "土木工程路径",
+    "graphX": 64,
+    "graphY": 28
+  },
+  {
+    "routeId": "health-route",
+    "programmeId": "bsc-health-informatics",
+    "routeType": "Year 1",
+    "routeTitle": "Health digital route",
+    "routeTitleCn": "健康数字路径",
+    "graphX": 64,
+    "graphY": 46
+  },
+  {
+    "routeId": "foundation-route",
+    "programmeId": "fdn-computing",
+    "routeType": "Foundation",
+    "routeTitle": "Foundation year route",
+    "routeTitleCn": "预科路径",
+    "graphX": 64,
+    "graphY": 68
+  },
+  {
+    "routeId": "engineering-foundation-route",
+    "programmeId": "fdn-engineering",
+    "routeType": "Foundation",
+    "routeTitle": "Supported engineering entry",
+    "routeTitleCn": "工程支持性入学路径",
+    "graphX": 64,
+    "graphY": 84
+  },
+  {
+    "routeId": "topup-route",
+    "programmeId": "bsc-computing-topup",
+    "routeType": "Top-up",
+    "routeTitle": "Computing top-up route",
+    "routeTitleCn": "计算学 Top-up 路径",
+    "graphX": 86,
+    "graphY": 24
+  },
+  {
+    "routeId": "transfer-route",
+    "programmeId": "beng-engineering-transfer",
+    "routeType": "Transfer",
+    "routeTitle": "Engineering transfer route",
+    "routeTitleCn": "工程学 Transfer 路径",
+    "graphX": 86,
+    "graphY": 52
+  },
+  {
+    "routeId": "cu-business-route",
+    "programmeId": "ba-business-management-leadership",
+    "routeType": "Year 1",
+    "routeTitle": "City business route",
+    "routeTitleCn": "城市商业路径",
+    "graphX": 34,
+    "graphY": 100
+  },
+  {
+    "routeId": "cu-electro-route",
+    "programmeId": "beng-electro-mechanical-engineering",
+    "routeType": "Year 1",
+    "routeTitle": "City engineering route",
+    "routeTitleCn": "城市工程路径",
+    "graphX": 64,
+    "graphY": 100
+  },
+  {
+    "routeId": "cu-public-health-route",
+    "programmeId": "ba-public-health-community-studies",
+    "routeType": "Year 1",
+    "routeTitle": "City public health route",
+    "routeTitleCn": "城市公共健康路径",
+    "graphX": 94,
+    "graphY": 100
+  },
+  {
+    "routeId": "cu-business-foundation-route",
+    "programmeId": "ba-business-management-leadership-foundation",
+    "routeType": "Foundation",
+    "routeTitle": "City business foundation route",
+    "routeTitleCn": "城市商业预科路径",
+    "graphX": 34,
+    "graphY": 118
+  },
+  {
+    "routeId": "cu-public-health-foundation-route",
+    "programmeId": "ba-public-health-community-studies-foundation",
+    "routeType": "Foundation",
+    "routeTitle": "City public health foundation route",
+    "routeTitleCn": "城市公共健康预科路径",
+    "graphX": 94,
+    "graphY": 118
+  }
+]

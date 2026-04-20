@@ -1,0 +1,22 @@
+[
+  {
+    "qualificationId": "qf-a-level",
+    "type": "A-level",
+    "equivalenceNotes": "Standard UK Level 3 qualification used as baseline for direct-entry comparison."
+  },
+  {
+    "qualificationId": "qf-btec",
+    "type": "BTEC",
+    "equivalenceNotes": "Vocational pathway mapped to direct-entry and alternative computing routes."
+  },
+  {
+    "qualificationId": "qf-ib",
+    "type": "IB",
+    "equivalenceNotes": "IB total points are assessed through equivalence notes before route feasibility scoring."
+  },
+  {
+    "qualificationId": "qf-international",
+    "type": "International",
+    "equivalenceNotes": "International qualifications require equivalence review before route recommendation."
+  }
+]

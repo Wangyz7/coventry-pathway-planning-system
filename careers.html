@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>未来就业发展</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=2026.04.15.3" />
+  </head>
+  <body class="app-page careers-page">
+    <div class="page-shell">
+      <nav class="module-nav panel">
+        <div class="brand">
+          <span class="brand-mark">PV</span>
+          <div>
+            <p class="eyebrow">模块 4<span class="en-sub">Module 4</span></p>
+            <h1>未来就业发展<span class="en-sub">Future Employment Outlook</span></h1>
+          </div>
+        </div>
+        <div class="module-links">
+          <a class="ghost-button link-button" href="index.html">首页<span class="en-sub">Home</span></a>
+          <a class="ghost-button link-button" href="planner.html">输入模块<span class="en-sub">Planner</span></a>
+          <a class="ghost-button link-button" href="results.html">输出模块<span class="en-sub">Output</span></a>
+          <a class="ghost-button link-button" href="comparison.html">情景对比<span class="en-sub">Comparison</span></a>
+          <a class="ghost-button link-button is-active" href="careers.html">就业发展<span class="en-sub">Careers</span></a>
+        </div>
+      </nav>
+
+      <section class="section">
+        <div class="careers-layout">
+          <div class="panel career-hero-panel">
+            <div class="panel-header">
+              <div>
+                <h3>就业发展<span class="en-sub">Careers</span></h3>
+              </div>
+            </div>
+
+            <div class="career-summary-grid">
+              <div class="career-meta-card">
+                <p class="career-meta-label">目标专业<span class="en-sub">Target subject</span></p>
+                <div id="career-target-subject" class="career-mode-pill">
+                  加载中<span class="en-sub">Loading</span>
+                </div>
+              </div>
+
+              <div class="career-meta-card">
+                <p class="career-meta-label">当前画像<span class="en-sub">Current profile</span></p>
+                <p id="career-profile-summary" class="career-meta-value">正在读取当前学生画像。</p>
+              </div>
+            </div>
+
+            <div class="career-headline-block">
+              <div class="career-headline-main">
+                <h2 id="career-headline">未来就业发展将在这里显示。</h2>
+              </div>
+            </div>
+
+            <div id="career-role-pills" class="career-pill-row"></div>
+          </div>
+
+          <div class="career-detail-grid">
+            <div class="panel career-detail-panel">
+              <div class="panel-header">
+                <div>
+                  <h3>典型岗位<span class="en-sub">Typical roles</span></h3>
+                </div>
+              </div>
+              <ul id="career-roles" class="career-list"></ul>
+            </div>
+
+            <div class="panel career-detail-panel">
+              <div class="panel-header">
+                <div>
+                  <h3>适配行业<span class="en-sub">Industry directions</span></h3>
+                </div>
+              </div>
+              <ul id="career-industries" class="career-list"></ul>
+            </div>
+
+            <div class="panel career-detail-panel">
+              <div class="panel-header">
+                <div>
+                  <h3>能力重点<span class="en-sub">Skill focus</span></h3>
+                </div>
+              </div>
+              <ul id="career-skills" class="career-list"></ul>
+            </div>
+          </div>
+
+          <div class="panel career-roadmap-panel">
+            <div class="panel-header">
+              <div>
+                <h3>发展路径<span class="en-sub">Development roadmap</span></h3>
+              </div>
+            </div>
+            <div id="career-roadmap" class="roadmap-grid"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script type="module" src="careers.js?v=2026.04.15.3"></script>
+  </body>
+</html>

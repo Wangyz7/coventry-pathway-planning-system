@@ -1,0 +1,208 @@
+{
+  "generatedAt": "2026-04-02",
+  "sourceDomain": "coventry.ac.uk",
+  "scope": "Coventry University computing pilot dataset for the pathway planning prototype",
+  "limitations": [
+    "Coventry publishes country-specific international academic entry requirements. In this pilot, generic International profiles are preserved as review-needed metadata rather than auto-evaluable hard thresholds.",
+    "The current website profile does not capture subject-level details such as Mathematics grade B at A level or Higher Level Maths in IB, so those course-specific checks are retained in notes and evidence instead of being fully automated.",
+    "The prototype maps Coventry's location labels into the existing internal campus labels Main campus and City campus."
+  ],
+  "programmes": [
+    {
+      "appMapping": {
+        "programmeId": "bsc-computer-science",
+        "routeId": "main-route"
+      },
+      "programmeName": "Computer Science BSc (Hons)",
+      "programmeNameCn": "计算机科学本科（荣誉）",
+      "location": "Coventry University (Coventry)",
+      "studyMode": [
+        "Full-time",
+        "Sandwich"
+      ],
+      "startDates": [
+        "September 2026",
+        "November 2026",
+        "January 2027",
+        "March 2027",
+        "May 2027",
+        "July 2027"
+      ],
+      "entryRequirements": {
+        "ucasPoints": 120,
+        "aLevel": "BBB including one from Mathematics, Physics, Chemistry, Further Mathematics, Computer Science, Computing or Design Technology",
+        "btec": "DDM in IT or a technical subject",
+        "ib": "29 points with a relevant Higher Level subject",
+        "international": "Country-specific requirements on Coventry entry requirements pages"
+      },
+      "english": "IELTS 6.0 overall with no component lower than 5.5",
+      "sources": [
+        {
+          "title": "Computer Science MSci/BSc (Hons)",
+          "url": "https://www.coventry.ac.uk/course-structure/ug/eec/computer-science-mscibsc-hons/"
+        }
+      ]
+    },
+    {
+      "appMapping": {
+        "programmeId": "bsc-software-engineering",
+        "routeId": "alt-route"
+      },
+      "programmeName": "Software Engineering BSc (Hons)",
+      "programmeNameCn": "软件工程本科（荣誉）",
+      "location": "Coventry University (Coventry)",
+      "studyMode": [
+        "Full-time",
+        "Sandwich"
+      ],
+      "startDates": [
+        "September 2026",
+        "November 2026",
+        "January 2027",
+        "March 2027",
+        "May 2027",
+        "July 2027"
+      ],
+      "entryRequirements": {
+        "ucasPoints": 112,
+        "aLevel": "BBC including one from Mathematics, Physics, Chemistry, Further Mathematics, Computer Science, Computing or Design Technology",
+        "btec": "DMM in IT or a technical subject",
+        "ib": "29 points with a relevant Higher Level subject",
+        "international": "Country-specific requirements on Coventry entry requirements pages"
+      },
+      "english": "IELTS 6.0 overall with no component lower than 5.5",
+      "sources": [
+        {
+          "title": "Software Engineering BSc (Hons)",
+          "url": "https://www.coventry.ac.uk/course-structure/ug/2026-27/ees/software-engineering-bsc/"
+        }
+      ]
+    },
+    {
+      "appMapping": {
+        "programmeId": "bsc-data-science",
+        "routeId": "data-route"
+      },
+      "programmeName": "Data Science BSc (Hons)",
+      "programmeNameCn": "数据科学本科（荣誉）",
+      "location": "Coventry University (Coventry)",
+      "studyMode": [
+        "Full-time",
+        "Sandwich"
+      ],
+      "startDates": [
+        "September 2026",
+        "November 2026",
+        "January 2027",
+        "March 2027",
+        "May 2027",
+        "July 2027"
+      ],
+      "entryRequirements": {
+        "ucasPoints": 120,
+        "aLevel": "BBB with Mathematics at grade B or above",
+        "btec": "Considered individually",
+        "ib": "29 points including Mathematics at Higher Level grade 5",
+        "international": "Country-specific requirements on Coventry entry requirements pages"
+      },
+      "english": "IELTS 6.0 overall with no component lower than 5.5",
+      "sources": [
+        {
+          "title": "Data Science MSci/BSc (Hons)",
+          "url": "https://www.coventry.ac.uk/course-structure/ug/eec/data-science-mscibsc/?term=2026-27"
+        }
+      ]
+    },
+    {
+      "appMapping": {
+        "programmeId": "bsc-cyber-security",
+        "routeId": "cyber-route"
+      },
+      "programmeName": "Ethical Hacking and Cyber Security BSc (Hons)",
+      "programmeNameCn": "道德黑客与网络安全本科（荣誉）",
+      "location": "Coventry University (Coventry)",
+      "studyMode": [
+        "Full-time",
+        "Sandwich"
+      ],
+      "startDates": [
+        "September 2026"
+      ],
+      "entryRequirements": {
+        "ucasPoints": 120,
+        "aLevel": "BBB including one from Mathematics, Physics, Chemistry, Further Mathematics, Computer Science, Computing or Design Technology",
+        "btec": "DDM in IT or a technical subject",
+        "ib": "29 points with a relevant Higher Level subject",
+        "international": "Country-specific requirements on Coventry entry requirements pages"
+      },
+      "english": "IELTS 6.0 overall with no component lower than 5.5",
+      "sources": [
+        {
+          "title": "Ethical Hacking and Cyber Security BSc (Hons)",
+          "url": "https://www.coventry.ac.uk/course-structure/ug/eec/ethical-hacking-and-cybersecurity-bsc/?term=2025-26"
+        }
+      ]
+    },
+    {
+      "appMapping": {
+        "programmeId": "fdn-computing",
+        "routeId": "foundation-route"
+      },
+      "programmeName": "Computing degree with foundation year",
+      "programmeNameCn": "计算机方向预科衔接课程",
+      "location": "CU Coventry then Coventry University (Coventry)",
+      "studyMode": [
+        "Full-time",
+        "Sandwich"
+      ],
+      "entryRequirements": {
+        "ucasTariff": 64,
+        "additional": "GCSE maths and English at grade 4/C or equivalent, plus at least one A2 level or BTEC equivalent qualification",
+        "availability": "Not currently available to international students on the referenced course page"
+      },
+      "english": "Prototype keeps English as admissions review because the foundation-year course pages route applicants to broader English requirements rather than a single pilot threshold here.",
+      "sources": [
+        {
+          "title": "Computer Science with Artificial Intelligence BSc (Hons) with foundation year",
+          "url": "https://www.coventry.ac.uk/course-structure/ug/eec/computer-science-with-artificial-intelligence-msci-bsc-hons/?term=2026-27&type=foundation"
+        },
+        {
+          "title": "Foundation Study",
+          "url": "https://www.coventry.ac.uk/study-at-coventry/undergraduate-study/foundation-study/"
+        }
+      ]
+    },
+    {
+      "appMapping": {
+        "programmeId": "ifp-computing",
+        "routeId": "not-yet-integrated"
+      },
+      "programmeName": "International Foundation Pathway - Computing Systems",
+      "programmeNameCn": "国际预科路径：计算系统",
+      "location": "CU Coventry (Coventry)",
+      "studyMode": [
+        "Full-time"
+      ],
+      "startDates": [
+        "March 2026 (IELTS 5.0)",
+        "May 2026 (IELTS 4.5/5.5)",
+        "June 2026 (IELTS 5.0)"
+      ],
+      "entryRequirements": {
+        "academic": "Breadth of qualifications recognised, adviser review required",
+        "englishBands": [
+          "IELTS 4.5 overall with no component lower than 4.5",
+          "IELTS 5.0 overall with no component lower than 4.5",
+          "IELTS 5.5 overall with no component lower than 5.0"
+        ]
+      },
+      "note": "Stored as raw official pilot data for future integration when the profile model captures international pathway-specific inputs.",
+      "sources": [
+        {
+          "title": "International Foundation Pathway - Computing Systems",
+          "url": "https://www.coventry.ac.uk/course-structure/foundation/if/computing/"
+        }
+      ]
+    }
+  ]
+}

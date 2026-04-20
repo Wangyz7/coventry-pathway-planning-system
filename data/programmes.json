@@ -1,0 +1,155 @@
+[
+  {
+    "programmeId": "bsc-computer-science",
+    "programmeName": "Computer Science BSc (Hons)",
+    "programmeNameCn": "计算机科学本科（荣誉）",
+    "faculty": "Faculty of Computing",
+    "campus": "Main campus",
+    "studyMode": "Full-time",
+    "degreeType": "BSc"
+  },
+  {
+    "programmeId": "bsc-software-engineering",
+    "programmeName": "Software Engineering BSc (Hons)",
+    "programmeNameCn": "软件工程本科（荣誉）",
+    "faculty": "Faculty of Computing",
+    "campus": "Main campus",
+    "studyMode": "Full-time",
+    "degreeType": "BSc"
+  },
+  {
+    "programmeId": "fdn-computing",
+    "programmeName": "Computing Foundation Year",
+    "programmeNameCn": "计算机方向预科",
+    "faculty": "Faculty of Computing",
+    "campus": "City campus",
+    "studyMode": "Full-time",
+    "degreeType": "Foundation"
+  },
+  {
+    "programmeId": "bsc-data-science",
+    "programmeName": "Data Science BSc (Hons)",
+    "programmeNameCn": "数据科学本科（荣誉）",
+    "faculty": "Faculty of Computing",
+    "campus": "Main campus",
+    "studyMode": "Full-time",
+    "degreeType": "BSc"
+  },
+  {
+    "programmeId": "bsc-cyber-security",
+    "programmeName": "Ethical Hacking and Cyber Security BSc (Hons)",
+    "programmeNameCn": "道德黑客与网络安全本科（荣誉）",
+    "faculty": "Faculty of Computing",
+    "campus": "Main campus",
+    "studyMode": "Full-time",
+    "degreeType": "BSc"
+  },
+  {
+    "programmeId": "bsc-business-analytics",
+    "programmeName": "Business Analytics and Management BSc (Hons)",
+    "programmeNameCn": "商业分析与管理本科（荣誉）",
+    "faculty": "College of Business and Law",
+    "campus": "Main campus",
+    "studyMode": "Full-time",
+    "degreeType": "BSc"
+  },
+  {
+    "programmeId": "beng-mechanical-engineering",
+    "programmeName": "Mechanical Engineering BEng (Hons)",
+    "programmeNameCn": "机械工程本科（荣誉）",
+    "faculty": "School of Engineering",
+    "campus": "Main campus",
+    "studyMode": "Full-time",
+    "degreeType": "BEng"
+  },
+  {
+    "programmeId": "beng-civil-engineering",
+    "programmeName": "Civil Engineering BEng (Hons)",
+    "programmeNameCn": "土木工程本科（荣誉）",
+    "faculty": "School of Engineering",
+    "campus": "Main campus",
+    "studyMode": "Full-time",
+    "degreeType": "BEng"
+  },
+  {
+    "programmeId": "bsc-health-informatics",
+    "programmeName": "Public Health BSc (Hons)",
+    "programmeNameCn": "公共卫生本科（荣誉）",
+    "faculty": "Faculty of Health and Life Sciences",
+    "campus": "Main campus",
+    "studyMode": "Full-time",
+    "degreeType": "BSc"
+  },
+  {
+    "programmeId": "fdn-engineering",
+    "programmeName": "Engineering Foundation Year",
+    "programmeNameCn": "工程方向预科",
+    "faculty": "School of Engineering",
+    "campus": "City campus",
+    "studyMode": "Full-time",
+    "degreeType": "Foundation"
+  },
+  {
+    "programmeId": "bsc-computing-topup",
+    "programmeName": "Informatics BSc (Hons) Top-up",
+    "programmeNameCn": "信息学 Top-up 本科（荣誉）",
+    "faculty": "School of Computing",
+    "campus": "Main campus",
+    "studyMode": "Full-time",
+    "degreeType": "Top-up"
+  },
+  {
+    "programmeId": "beng-engineering-transfer",
+    "programmeName": "Engineering Transfer Route",
+    "programmeNameCn": "工程学转学路径",
+    "faculty": "School of Engineering",
+    "campus": "Main campus",
+    "studyMode": "Full-time",
+    "degreeType": "Transfer"
+  },
+  {
+    "programmeId": "ba-business-management-leadership",
+    "programmeName": "Business Management and Leadership BA (Hons)",
+    "programmeNameCn": "商业管理与领导力本科（荣誉）",
+    "faculty": "CU Coventry Business",
+    "campus": "City campus",
+    "studyMode": "Full-time",
+    "degreeType": "BA"
+  },
+  {
+    "programmeId": "beng-electro-mechanical-engineering",
+    "programmeName": "Electro-Mechanical Engineering BEng (Hons)",
+    "programmeNameCn": "机电工程本科（荣誉）",
+    "faculty": "CU Coventry Engineering",
+    "campus": "City campus",
+    "studyMode": "Full-time",
+    "degreeType": "BEng"
+  },
+  {
+    "programmeId": "ba-public-health-community-studies",
+    "programmeName": "Public Health and Community Studies BA (Hons)",
+    "programmeNameCn": "公共健康与社区研究本科（荣誉）",
+    "faculty": "CU Coventry Health",
+    "campus": "City campus",
+    "studyMode": "Flexible",
+    "degreeType": "BA"
+  },
+  {
+    "programmeId": "ba-business-management-leadership-foundation",
+    "programmeName": "Business Management and Leadership BA (Hons) with foundation year",
+    "programmeNameCn": "商业管理与领导力本科（荣誉）含预科",
+    "faculty": "CU Coventry Business",
+    "campus": "City campus",
+    "studyMode": "Full-time",
+    "degreeType": "Foundation"
+  },
+  {
+    "programmeId": "ba-public-health-community-studies-foundation",
+    "programmeName": "Public Health and Community Studies BA (Hons) with foundation year",
+    "programmeNameCn": "公共健康与社区研究本科（荣誉）含预科",
+    "faculty": "CU Coventry Health",
+    "campus": "City campus",
+    "studyMode": "Flexible",
+    "degreeType": "Foundation"
+  }
+]

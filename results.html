@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>输出模块</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=2026.04.15.3" />
+  </head>
+  <body class="app-page results-page">
+    <div class="page-shell">
+      <nav class="module-nav panel">
+        <div class="brand">
+          <span class="brand-mark">PV</span>
+          <div>
+            <p class="eyebrow">模块 2<span class="en-sub">Module 2</span></p>
+            <h1>输出模块<span class="en-sub">Output Module</span></h1>
+          </div>
+        </div>
+        <div class="module-links">
+          <a class="ghost-button link-button" href="index.html">首页<span class="en-sub">Home</span></a>
+          <a class="ghost-button link-button" href="planner.html">输入模块<span class="en-sub">Planner</span></a>
+          <a class="ghost-button link-button is-active" href="results.html">输出模块<span class="en-sub">Output</span></a>
+          <a class="ghost-button link-button" href="comparison.html">情景对比<span class="en-sub">Comparison</span></a>
+          <a class="ghost-button link-button" href="careers.html">就业发展<span class="en-sub">Careers</span></a>
+        </div>
+      </nav>
+
+      <section class="section">
+        <div class="results-layout">
+          <div class="panel graph-panel">
+            <div class="panel-header">
+              <div>
+                <h3>路径图<span class="en-sub">Pathway Graph</span></h3>
+                <p id="graph-summary">生成路径后在此显示结果。<span class="en-sub">Results will appear here after generation.</span></p>
+              </div>
+              <div class="legend">
+                <span class="legend-item eligible">符合要求<span class="en-sub">Eligible</span></span>
+                <span class="legend-item conditional">有条件符合<span class="en-sub">Conditional</span></span>
+                <span class="legend-item review">建议审核<span class="en-sub">Review</span></span>
+                <span class="legend-item close">接近达标<span class="en-sub">Close</span></span>
+                <span class="legend-item foundation">预科可选<span class="en-sub">Foundation</span></span>
+                <span class="legend-item ineligible">暂不符合<span class="en-sub">Not eligible</span></span>
+              </div>
+            </div>
+            <div class="graph-toolbar">
+              <label>
+                校区筛选
+                <span class="en-sub">Filter by Campus</span>
+                <select id="filter-campus"><option value="">全部 / All</option></select>
+              </label>
+              <label>
+                学院筛选
+                <span class="en-sub">Filter by Faculty</span>
+                <select id="filter-faculty"><option value="">全部 / All</option></select>
+              </label>
+              <label>
+                模式筛选
+                <span class="en-sub">Filter by Study Mode</span>
+                <select id="filter-mode"><option value="">全部 / All</option></select>
+              </label>
+              <label class="toggle-label" for="filter-relevant">
+                路线范围
+                <span class="en-sub">Route Scope</span>
+                <span class="toggle-control">
+                  <input id="filter-relevant" type="checkbox" checked />
+                  <span class="toggle-copy">
+                    仅显示目标专业主路径
+                    <span class="en-sub">Only show primary routes for the current target subject</span>
+                  </span>
+                </span>
+              </label>
+              <label>
+                缩放
+                <span class="en-sub">Zoom</span>
+                <input id="graph-zoom" type="range" min="80" max="130" value="100" />
+              </label>
+            </div>
+            <div id="graph-canvas" class="graph-canvas"></div>
+          </div>
+
+          <aside class="panel detail-panel">
+            <div class="panel-header">
+              <div>
+                <h3>路径详情<span class="en-sub">Route Details</span></h3>
+              </div>
+            </div>
+            <div id="detail-content" class="detail-content empty-state">
+              请选择一个路径节点。
+              <span class="en-sub">Select a pathway node.</span>
+            </div>
+            <div class="qa-box">
+              <div class="panel-header">
+                <div>
+                  <h3>AI 问答<span class="en-sub">AI Q&A</span></h3>
+                </div>
+              </div>
+              <div class="qa-status-strip">
+                <div id="qa-system-status" class="qa-status-card">
+                  AI 状态：正在检查
+                  <span class="en-sub">AI status: Checking connection</span>
+                </div>
+                <div id="qa-answer-provider" class="qa-status-card">
+                  当前回答来源：未提问
+                  <span class="en-sub">Current answer provider: No answer yet</span>
+                </div>
+              </div>
+              <form id="qa-form" class="qa-form">
+                <input
+                  id="qa-input"
+                  type="text"
+                  placeholder="例如：为什么这条路径当前不符合？ / Why is this route not eligible yet?"
+                />
+                <button id="qa-submit" type="submit" class="secondary-button">提问<span class="en-sub">Ask</span></button>
+              </form>
+              <div id="qa-answer" class="qa-answer empty-state">
+                选择路径后即可提问。
+                <span class="en-sub">Choose a route and ask a question.</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </div>
+
+    <script type="module" src="app.js?v=2026.04.15.3"></script>
+  </body>
+</html>

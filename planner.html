@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>学生信息输入模块</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=2026.04.15.3" />
+  </head>
+  <body class="app-page planner-page">
+    <div class="page-shell">
+      <nav class="module-nav panel">
+        <div class="brand">
+          <span class="brand-mark">PV</span>
+          <div>
+            <p class="eyebrow">模块 1<span class="en-sub">Module 1</span></p>
+            <h1>学生信息输入<span class="en-sub">Student Profile Input</span></h1>
+          </div>
+        </div>
+        <div class="module-links">
+          <a class="ghost-button link-button" href="index.html">首页<span class="en-sub">Home</span></a>
+          <a class="ghost-button link-button is-active" href="planner.html">输入模块<span class="en-sub">Planner</span></a>
+          <a class="ghost-button link-button" href="results.html">输出模块<span class="en-sub">Output</span></a>
+          <a class="ghost-button link-button" href="comparison.html">情景对比<span class="en-sub">Comparison</span></a>
+          <a class="ghost-button link-button" href="careers.html">就业发展<span class="en-sub">Careers</span></a>
+        </div>
+      </nav>
+
+      <section class="section">
+        <div class="planner-layout">
+          <form id="student-form" class="panel form-panel">
+            <fieldset class="field-section">
+              <legend>学术条件<span class="en-sub">Academic Inputs</span></legend>
+              <div class="field-grid">
+                <label>
+                  学历体系
+                  <span class="en-sub">Qualification System</span>
+                  <select name="qualificationSystem" required>
+                    <option value="">请选择 / Select one</option>
+                    <option value="A-level">A-level / 英国高中课程</option>
+                    <option value="BTEC">BTEC / 职业教育课程</option>
+                    <option value="IB">IB / 国际文凭</option>
+                    <option value="International">International / 国际体系</option>
+                  </select>
+                </label>
+
+                <label>
+                  预测成绩
+                  <span class="en-sub">Predicted Grades</span>
+                  <input type="text" name="predictedGrades" placeholder="例如 ABB / DDM / 32 points" required />
+                </label>
+
+                <label>
+                  英语语言状态
+                  <span class="en-sub">English Language Status</span>
+                  <select name="englishStatus" required>
+                    <option value="">请选择 / Select one</option>
+                    <option value="IELTS 6.0 achieved">已达到 IELTS 6.0 / IELTS 6.0 achieved</option>
+                    <option value="IELTS 6.5 achieved">已达到 IELTS 6.5 / IELTS 6.5 achieved</option>
+                    <option value="IELTS pending">IELTS 待补交 / IELTS pending</option>
+                    <option value="Waiver possible">可申请豁免 / Waiver possible</option>
+                    <option value="Needs test">需要参加语言考试 / Needs test</option>
+                  </select>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="field-section">
+              <legend>学习偏好<span class="en-sub">Preferences</span></legend>
+              <div class="field-grid">
+                <label>
+                  校区偏好
+                  <span class="en-sub">Campus Preference</span>
+                  <select name="campusPreference" required>
+                    <option value="">请选择 / Select one</option>
+                    <option value="Main campus">主校区 / Main campus</option>
+                    <option value="City campus">城市校区 / City campus</option>
+                    <option value="Either">均可 / Either</option>
+                  </select>
+                </label>
+
+                <label>
+                  学习方式
+                  <span class="en-sub">Study Mode</span>
+                  <select name="studyMode" required>
+                    <option value="">请选择 / Select one</option>
+                    <option value="Full-time">全日制 / Full-time</option>
+                    <option value="Part-time">非全日制 / Part-time</option>
+                    <option value="Flexible">灵活模式 / Flexible</option>
+                  </select>
+                </label>
+
+                <label>
+                  目标专业 / 学院
+                  <span class="en-sub">Target Subject / Faculty</span>
+                  <select name="targetSubject" required>
+                    <option value="">请选择 / Select one</option>
+                    <option value="Computer Science">计算机科学 / Computer Science</option>
+                    <option value="Business Analytics">商业分析 / Business Analytics</option>
+                    <option value="Engineering">工程学 / Engineering</option>
+                    <option value="Health Sciences">健康科学 / Health Sciences</option>
+                  </select>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="form-actions">
+              <button type="button" id="clear-profile" class="ghost-button">清空已保存画像<span class="en-sub">Clear Saved Profile</span></button>
+              <button type="submit" class="primary-button">保存并查看输出模块<span class="en-sub">Save and Open Output Module</span></button>
+            </div>
+
+            <div id="form-message" class="form-message" aria-live="polite"></div>
+          </form>
+        </div>
+      </section>
+    </div>
+
+    <script type="module" src="planner.js?v=2026.04.15.3"></script>
+  </body>
+</html>

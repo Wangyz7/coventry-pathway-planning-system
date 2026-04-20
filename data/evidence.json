@@ -1,0 +1,818 @@
+[
+  {
+    "evidenceId": "ev-main-qualification",
+    "requirementId": "req-main-qualification",
+    "sourceTitle": "Coventry University course page: Computer Science BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/computer-science-mscibsc-hons/",
+    "updatedTime": "2026-04-02",
+    "version": "coventry-2026-04-02"
+  },
+  {
+    "evidenceId": "ev-main-grade",
+    "requirementId": "req-main-grade",
+    "sourceTitle": "Coventry University course page: Computer Science BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/computer-science-mscibsc-hons/",
+    "updatedTime": "2026-04-02",
+    "version": "coventry-2026-04-02"
+  },
+  {
+    "evidenceId": "ev-main-english",
+    "requirementId": "req-main-english",
+    "sourceTitle": "Coventry University course page: Computer Science BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/computer-science-mscibsc-hons/",
+    "updatedTime": "2026-04-02",
+    "version": "coventry-2026-04-02"
+  },
+  {
+    "evidenceId": "ev-main-subject",
+    "requirementId": "req-main-subject",
+    "sourceTitle": "Coventry University course page: Computer Science BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/computer-science-mscibsc-hons/",
+    "updatedTime": "2026-04-02",
+    "version": "coventry-2026-04-02"
+  },
+  {
+    "evidenceId": "ev-main-campus",
+    "requirementId": "req-main-campus",
+    "sourceTitle": "Coventry University course page: Computer Science BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/computer-science-mscibsc-hons/",
+    "updatedTime": "2026-04-02",
+    "version": "coventry-2026-04-02"
+  },
+  {
+    "evidenceId": "ev-main-mode",
+    "requirementId": "req-main-mode",
+    "sourceTitle": "Coventry University course page: Computer Science BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/computer-science-mscibsc-hons/",
+    "updatedTime": "2026-04-02",
+    "version": "coventry-2026-04-02"
+  },
+  {
+    "evidenceId": "ev-alt-qualification",
+    "requirementId": "req-alt-qualification",
+    "sourceTitle": "Coventry University course page: Software Engineering BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/2026-27/ees/software-engineering-bsc/",
+    "updatedTime": "2026-04-02",
+    "version": "coventry-2026-04-02"
+  },
+  {
+    "evidenceId": "ev-alt-grade",
+    "requirementId": "req-alt-grade",
+    "sourceTitle": "Coventry University course page: Software Engineering BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/2026-27/ees/software-engineering-bsc/",
+    "updatedTime": "2026-04-02",
+    "version": "coventry-2026-04-02"
+  },
+  {
+    "evidenceId": "ev-alt-english",
+    "requirementId": "req-alt-english",
+    "sourceTitle": "Coventry University course page: Software Engineering BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/2026-27/ees/software-engineering-bsc/",
+    "updatedTime": "2026-04-02",
+    "version": "coventry-2026-04-02"
+  },
+  {
+    "evidenceId": "ev-alt-subject",
+    "requirementId": "req-alt-subject",
+    "sourceTitle": "Coventry University course page: Software Engineering BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/2026-27/ees/software-engineering-bsc/",
+    "updatedTime": "2026-04-02",
+    "version": "coventry-2026-04-02"
+  },
+  {
+    "evidenceId": "ev-alt-campus",
+    "requirementId": "req-alt-campus",
+    "sourceTitle": "Coventry University course page: Software Engineering BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/2026-27/ees/software-engineering-bsc/",
+    "updatedTime": "2026-04-02",
+    "version": "coventry-2026-04-02"
+  },
+  {
+    "evidenceId": "ev-alt-mode",
+    "requirementId": "req-alt-mode",
+    "sourceTitle": "Coventry University course page: Software Engineering BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/2026-27/ees/software-engineering-bsc/",
+    "updatedTime": "2026-04-02",
+    "version": "coventry-2026-04-02"
+  },
+  {
+    "evidenceId": "ev-data-qualification",
+    "requirementId": "req-data-qualification",
+    "sourceTitle": "Coventry University course page: Data Science BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/data-science-mscibsc/?term=2026-27",
+    "updatedTime": "2026-04-02",
+    "version": "coventry-2026-04-02"
+  },
+  {
+    "evidenceId": "ev-data-grade",
+    "requirementId": "req-data-grade",
+    "sourceTitle": "Coventry University course page: Data Science BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/data-science-mscibsc/?term=2026-27",
+    "updatedTime": "2026-04-02",
+    "version": "coventry-2026-04-02"
+  },
+  {
+    "evidenceId": "ev-data-english",
+    "requirementId": "req-data-english",
+    "sourceTitle": "Coventry University course page: Data Science BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/data-science-mscibsc/?term=2026-27",
+    "updatedTime": "2026-04-02",
+    "version": "coventry-2026-04-02"
+  },
+  {
+    "evidenceId": "ev-data-subject",
+    "requirementId": "req-data-subject",
+    "sourceTitle": "Coventry University course page: Data Science BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/data-science-mscibsc/?term=2026-27",
+    "updatedTime": "2026-04-02",
+    "version": "coventry-2026-04-02"
+  },
+  {
+    "evidenceId": "ev-data-campus",
+    "requirementId": "req-data-campus",
+    "sourceTitle": "Coventry University course page: Data Science BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/data-science-mscibsc/?term=2026-27",
+    "updatedTime": "2026-04-02",
+    "version": "coventry-2026-04-02"
+  },
+  {
+    "evidenceId": "ev-data-mode",
+    "requirementId": "req-data-mode",
+    "sourceTitle": "Coventry University course page: Data Science BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/data-science-mscibsc/?term=2026-27",
+    "updatedTime": "2026-04-02",
+    "version": "coventry-2026-04-02"
+  },
+  {
+    "evidenceId": "ev-cyber-qualification",
+    "requirementId": "req-cyber-qualification",
+    "sourceTitle": "Coventry University course page: Ethical Hacking and Cyber Security BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/ethical-hacking-and-cybersecurity-bsc/?term=2025-26",
+    "updatedTime": "2026-04-02",
+    "version": "coventry-2026-04-02"
+  },
+  {
+    "evidenceId": "ev-cyber-grade",
+    "requirementId": "req-cyber-grade",
+    "sourceTitle": "Coventry University course page: Ethical Hacking and Cyber Security BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/ethical-hacking-and-cybersecurity-bsc/?term=2025-26",
+    "updatedTime": "2026-04-02",
+    "version": "coventry-2026-04-02"
+  },
+  {
+    "evidenceId": "ev-cyber-english",
+    "requirementId": "req-cyber-english",
+    "sourceTitle": "Coventry University course page: Ethical Hacking and Cyber Security BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/ethical-hacking-and-cybersecurity-bsc/?term=2025-26",
+    "updatedTime": "2026-04-02",
+    "version": "coventry-2026-04-02"
+  },
+  {
+    "evidenceId": "ev-cyber-subject",
+    "requirementId": "req-cyber-subject",
+    "sourceTitle": "Coventry University course page: Ethical Hacking and Cyber Security BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/ethical-hacking-and-cybersecurity-bsc/?term=2025-26",
+    "updatedTime": "2026-04-02",
+    "version": "coventry-2026-04-02"
+  },
+  {
+    "evidenceId": "ev-cyber-campus",
+    "requirementId": "req-cyber-campus",
+    "sourceTitle": "Coventry University course page: Ethical Hacking and Cyber Security BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/ethical-hacking-and-cybersecurity-bsc/?term=2025-26",
+    "updatedTime": "2026-04-02",
+    "version": "coventry-2026-04-02"
+  },
+  {
+    "evidenceId": "ev-cyber-mode",
+    "requirementId": "req-cyber-mode",
+    "sourceTitle": "Coventry University course page: Ethical Hacking and Cyber Security BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/ethical-hacking-and-cybersecurity-bsc/?term=2025-26",
+    "updatedTime": "2026-04-02",
+    "version": "coventry-2026-04-02"
+  },
+  {
+    "evidenceId": "ev-analytics-qualification",
+    "requirementId": "req-analytics-qualification",
+    "sourceTitle": "Coventry University course page: Business Analytics and Management BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/cbl/business-analytics-management/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-analytics-grade",
+    "requirementId": "req-analytics-grade",
+    "sourceTitle": "Coventry University course page: Business Analytics and Management BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/cbl/business-analytics-management/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-analytics-english",
+    "requirementId": "req-analytics-english",
+    "sourceTitle": "Coventry University English language requirements",
+    "sourceUrl": "https://www.coventry.ac.uk/international-students-hub/new-students/how-to-apply/english-language-requirements/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-analytics-subject",
+    "requirementId": "req-analytics-subject",
+    "sourceTitle": "Coventry University course page: Business Analytics and Management BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/cbl/business-analytics-management/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-analytics-campus",
+    "requirementId": "req-analytics-campus",
+    "sourceTitle": "Coventry University course page: Business Analytics and Management BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/cbl/business-analytics-management/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-analytics-mode",
+    "requirementId": "req-analytics-mode",
+    "sourceTitle": "Coventry University course page: Business Analytics and Management BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/cbl/business-analytics-management/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-mechanical-qualification",
+    "requirementId": "req-mechanical-qualification",
+    "sourceTitle": "Coventry University course page: Mechanical Engineering BEng (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/mechanical-engineering-mengbeng-hons/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-mechanical-grade",
+    "requirementId": "req-mechanical-grade",
+    "sourceTitle": "Coventry University course page: Mechanical Engineering BEng (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/mechanical-engineering-mengbeng-hons/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-mechanical-english",
+    "requirementId": "req-mechanical-english",
+    "sourceTitle": "Coventry University English language requirements",
+    "sourceUrl": "https://www.coventry.ac.uk/international-students-hub/new-students/how-to-apply/english-language-requirements/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-mechanical-subject",
+    "requirementId": "req-mechanical-subject",
+    "sourceTitle": "Coventry University course page: Mechanical Engineering BEng (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/mechanical-engineering-mengbeng-hons/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-mechanical-campus",
+    "requirementId": "req-mechanical-campus",
+    "sourceTitle": "Coventry University course page: Mechanical Engineering BEng (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/mechanical-engineering-mengbeng-hons/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-mechanical-mode",
+    "requirementId": "req-mechanical-mode",
+    "sourceTitle": "Coventry University course page: Mechanical Engineering BEng (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/mechanical-engineering-mengbeng-hons/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-civil-qualification",
+    "requirementId": "req-civil-qualification",
+    "sourceTitle": "Coventry University course page: Civil Engineering BEng (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/civil-engineering-mengbeng-hons/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-civil-grade",
+    "requirementId": "req-civil-grade",
+    "sourceTitle": "Coventry University course page: Civil Engineering BEng (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/civil-engineering-mengbeng-hons/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-civil-english",
+    "requirementId": "req-civil-english",
+    "sourceTitle": "Coventry University English language requirements",
+    "sourceUrl": "https://www.coventry.ac.uk/international-students-hub/new-students/how-to-apply/english-language-requirements/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-civil-subject",
+    "requirementId": "req-civil-subject",
+    "sourceTitle": "Coventry University course page: Civil Engineering BEng (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/civil-engineering-mengbeng-hons/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-civil-campus",
+    "requirementId": "req-civil-campus",
+    "sourceTitle": "Coventry University course page: Civil Engineering BEng (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/civil-engineering-mengbeng-hons/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-civil-mode",
+    "requirementId": "req-civil-mode",
+    "sourceTitle": "Coventry University course page: Civil Engineering BEng (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/civil-engineering-mengbeng-hons/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-health-qualification",
+    "requirementId": "req-health-qualification",
+    "sourceTitle": "Coventry University course page: Public Health BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/hls/public-health-bsc/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-health-grade",
+    "requirementId": "req-health-grade",
+    "sourceTitle": "Coventry University course page: Public Health BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/hls/public-health-bsc/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-health-english",
+    "requirementId": "req-health-english",
+    "sourceTitle": "Coventry University English language requirements",
+    "sourceUrl": "https://www.coventry.ac.uk/international-students-hub/new-students/how-to-apply/english-language-requirements/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-health-subject",
+    "requirementId": "req-health-subject",
+    "sourceTitle": "Coventry University course page: Public Health BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/hls/public-health-bsc/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-health-campus",
+    "requirementId": "req-health-campus",
+    "sourceTitle": "Coventry University course page: Public Health BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/hls/public-health-bsc/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-health-mode",
+    "requirementId": "req-health-mode",
+    "sourceTitle": "Coventry University course page: Public Health BSc (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/hls/public-health-bsc/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-fdn-qualification",
+    "requirementId": "req-fdn-qualification",
+    "sourceTitle": "Coventry University course page: Computing degree with foundation year",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/computer-science-with-artificial-intelligence-msci-bsc-hons/?term=2026-27&type=foundation",
+    "updatedTime": "2026-04-02",
+    "version": "coventry-2026-04-02"
+  },
+  {
+    "evidenceId": "ev-fdn-grade",
+    "requirementId": "req-fdn-grade",
+    "sourceTitle": "Coventry University course page: Computing degree with foundation year",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/computer-science-with-artificial-intelligence-msci-bsc-hons/?term=2026-27&type=foundation",
+    "updatedTime": "2026-04-02",
+    "version": "coventry-2026-04-02"
+  },
+  {
+    "evidenceId": "ev-fdn-english",
+    "requirementId": "req-fdn-english",
+    "sourceTitle": "Coventry University English language requirements",
+    "sourceUrl": "https://www.coventry.ac.uk/international-students-hub/new-students/how-to-apply/english-language-requirements/",
+    "updatedTime": "2026-04-02",
+    "version": "coventry-2026-04-02"
+  },
+  {
+    "evidenceId": "ev-fdn-subject",
+    "requirementId": "req-fdn-subject",
+    "sourceTitle": "Coventry University Foundation Study",
+    "sourceUrl": "https://www.coventry.ac.uk/study-at-coventry/undergraduate-study/foundation-study/",
+    "updatedTime": "2026-04-02",
+    "version": "coventry-2026-04-02"
+  },
+  {
+    "evidenceId": "ev-fdn-campus",
+    "requirementId": "req-fdn-campus",
+    "sourceTitle": "Coventry University Foundation Study",
+    "sourceUrl": "https://www.coventry.ac.uk/study-at-coventry/undergraduate-study/foundation-study/",
+    "updatedTime": "2026-04-02",
+    "version": "coventry-2026-04-02"
+  },
+  {
+    "evidenceId": "ev-fdn-mode",
+    "requirementId": "req-fdn-mode",
+    "sourceTitle": "Coventry University course page: Computing degree with foundation year",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/eec/computer-science-with-artificial-intelligence-msci-bsc-hons/?term=2026-27&type=foundation",
+    "updatedTime": "2026-04-02",
+    "version": "coventry-2026-04-02"
+  },
+  {
+    "evidenceId": "ev-engfdn-qualification",
+    "requirementId": "req-engfdn-qualification",
+    "sourceTitle": "Coventry University Foundation Study",
+    "sourceUrl": "https://www.coventry.ac.uk/study-at-coventry/undergraduate-study/foundation-study/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-engfdn-grade",
+    "requirementId": "req-engfdn-grade",
+    "sourceTitle": "Coventry University Foundation Study",
+    "sourceUrl": "https://www.coventry.ac.uk/study-at-coventry/undergraduate-study/foundation-study/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-engfdn-english",
+    "requirementId": "req-engfdn-english",
+    "sourceTitle": "Coventry University English language requirements",
+    "sourceUrl": "https://www.coventry.ac.uk/international-students-hub/new-students/how-to-apply/english-language-requirements/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-engfdn-subject",
+    "requirementId": "req-engfdn-subject",
+    "sourceTitle": "Coventry University Foundation Study",
+    "sourceUrl": "https://www.coventry.ac.uk/study-at-coventry/undergraduate-study/foundation-study/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-engfdn-campus",
+    "requirementId": "req-engfdn-campus",
+    "sourceTitle": "Coventry University Foundation Study",
+    "sourceUrl": "https://www.coventry.ac.uk/study-at-coventry/undergraduate-study/foundation-study/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-engfdn-mode",
+    "requirementId": "req-engfdn-mode",
+    "sourceTitle": "Coventry University Foundation Study",
+    "sourceUrl": "https://www.coventry.ac.uk/study-at-coventry/undergraduate-study/foundation-study/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-topup-qualification",
+    "requirementId": "req-topup-qualification",
+    "sourceTitle": "Coventry University course page: Informatics BSc (Hons) Top-up",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/top-up/informatics-bsc-hons-top-up2/?term=2026-27",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-topup-grade",
+    "requirementId": "req-topup-grade",
+    "sourceTitle": "Coventry University course page: Informatics BSc (Hons) Top-up",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/top-up/informatics-bsc-hons-top-up2/?term=2026-27",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-topup-english",
+    "requirementId": "req-topup-english",
+    "sourceTitle": "Coventry University English language requirements",
+    "sourceUrl": "https://www.coventry.ac.uk/international-students-hub/new-students/how-to-apply/english-language-requirements/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-topup-subject",
+    "requirementId": "req-topup-subject",
+    "sourceTitle": "Coventry University course page: Informatics BSc (Hons) Top-up",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/top-up/informatics-bsc-hons-top-up2/?term=2026-27",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-topup-campus",
+    "requirementId": "req-topup-campus",
+    "sourceTitle": "Coventry University course page: Informatics BSc (Hons) Top-up",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/top-up/informatics-bsc-hons-top-up2/?term=2026-27",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-topup-mode",
+    "requirementId": "req-topup-mode",
+    "sourceTitle": "Coventry University course page: Informatics BSc (Hons) Top-up",
+    "sourceUrl": "https://www.coventry.ac.uk/course-structure/ug/top-up/informatics-bsc-hons-top-up2/?term=2026-27",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-transfer-qualification",
+    "requirementId": "req-transfer-qualification",
+    "sourceTitle": "Coventry University transfer options",
+    "sourceUrl": "https://www.coventry.ac.uk/study-at-coventry/student-support/options-for-transferring/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-transfer-grade",
+    "requirementId": "req-transfer-grade",
+    "sourceTitle": "Coventry University transfer options",
+    "sourceUrl": "https://www.coventry.ac.uk/study-at-coventry/student-support/options-for-transferring/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-transfer-english",
+    "requirementId": "req-transfer-english",
+    "sourceTitle": "Coventry University English language requirements",
+    "sourceUrl": "https://www.coventry.ac.uk/international-students-hub/new-students/how-to-apply/english-language-requirements/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-transfer-subject",
+    "requirementId": "req-transfer-subject",
+    "sourceTitle": "Coventry University School of Engineering",
+    "sourceUrl": "https://www.coventry.ac.uk/study-at-coventry/colleges-and-schools/engineering-environment-and-science/engineering/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-transfer-campus",
+    "requirementId": "req-transfer-campus",
+    "sourceTitle": "Coventry University School of Engineering",
+    "sourceUrl": "https://www.coventry.ac.uk/study-at-coventry/colleges-and-schools/engineering-environment-and-science/engineering/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-transfer-mode",
+    "requirementId": "req-transfer-mode",
+    "sourceTitle": "Coventry University School of Engineering",
+    "sourceUrl": "https://www.coventry.ac.uk/study-at-coventry/colleges-and-schools/engineering-environment-and-science/engineering/",
+    "updatedTime": "2026-04-12",
+    "version": "coventry-2026-04-12"
+  },
+  {
+    "evidenceId": "ev-cubiz-qualification",
+    "requirementId": "req-cubiz-qualification",
+    "sourceTitle": "CU Coventry course page: Business Management and Leadership BA (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/cuc/course-structure/hnc-hnd-degree/business-mgt-leadership/",
+    "updatedTime": "2026-04-14",
+    "version": "coventry-2026-04-14"
+  },
+  {
+    "evidenceId": "ev-cubiz-grade",
+    "requirementId": "req-cubiz-grade",
+    "sourceTitle": "CU Coventry course page: Business Management and Leadership BA (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/cuc/course-structure/hnc-hnd-degree/business-mgt-leadership/",
+    "updatedTime": "2026-04-14",
+    "version": "coventry-2026-04-14"
+  },
+  {
+    "evidenceId": "ev-cubiz-english",
+    "requirementId": "req-cubiz-english",
+    "sourceTitle": "CU Coventry course page: Business Management and Leadership BA (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/cuc/course-structure/hnc-hnd-degree/business-mgt-leadership/",
+    "updatedTime": "2026-04-14",
+    "version": "coventry-2026-04-14"
+  },
+  {
+    "evidenceId": "ev-cubiz-subject",
+    "requirementId": "req-cubiz-subject",
+    "sourceTitle": "CU Coventry course page: Business Management and Leadership BA (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/cuc/course-structure/hnc-hnd-degree/business-mgt-leadership/",
+    "updatedTime": "2026-04-14",
+    "version": "coventry-2026-04-14"
+  },
+  {
+    "evidenceId": "ev-cubiz-campus",
+    "requirementId": "req-cubiz-campus",
+    "sourceTitle": "CU Coventry course page: Business Management and Leadership BA (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/cuc/course-structure/hnc-hnd-degree/business-mgt-leadership/",
+    "updatedTime": "2026-04-14",
+    "version": "coventry-2026-04-14"
+  },
+  {
+    "evidenceId": "ev-cubiz-mode",
+    "requirementId": "req-cubiz-mode",
+    "sourceTitle": "CU Coventry course page: Business Management and Leadership BA (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/cuc/course-structure/hnc-hnd-degree/business-mgt-leadership/",
+    "updatedTime": "2026-04-14",
+    "version": "coventry-2026-04-14"
+  },
+  {
+    "evidenceId": "ev-cuelec-qualification",
+    "requirementId": "req-cuelec-qualification",
+    "sourceTitle": "CU Coventry course page: Electro-Mechanical Engineering BEng (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/cuc/course-structure/hnc-hnd-degree/electro-mechanical-engineering/?term=2026-27",
+    "updatedTime": "2026-04-14",
+    "version": "coventry-2026-04-14"
+  },
+  {
+    "evidenceId": "ev-cuelec-grade",
+    "requirementId": "req-cuelec-grade",
+    "sourceTitle": "CU Coventry course page: Electro-Mechanical Engineering BEng (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/cuc/course-structure/hnc-hnd-degree/electro-mechanical-engineering/?term=2026-27",
+    "updatedTime": "2026-04-14",
+    "version": "coventry-2026-04-14"
+  },
+  {
+    "evidenceId": "ev-cuelec-english",
+    "requirementId": "req-cuelec-english",
+    "sourceTitle": "CU Coventry course page: Electro-Mechanical Engineering BEng (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/cuc/course-structure/hnc-hnd-degree/electro-mechanical-engineering/?term=2026-27",
+    "updatedTime": "2026-04-14",
+    "version": "coventry-2026-04-14"
+  },
+  {
+    "evidenceId": "ev-cuelec-subject",
+    "requirementId": "req-cuelec-subject",
+    "sourceTitle": "CU Coventry course page: Electro-Mechanical Engineering BEng (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/cuc/course-structure/hnc-hnd-degree/electro-mechanical-engineering/?term=2026-27",
+    "updatedTime": "2026-04-14",
+    "version": "coventry-2026-04-14"
+  },
+  {
+    "evidenceId": "ev-cuelec-campus",
+    "requirementId": "req-cuelec-campus",
+    "sourceTitle": "CU Coventry course page: Electro-Mechanical Engineering BEng (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/cuc/course-structure/hnc-hnd-degree/electro-mechanical-engineering/?term=2026-27",
+    "updatedTime": "2026-04-14",
+    "version": "coventry-2026-04-14"
+  },
+  {
+    "evidenceId": "ev-cuelec-mode",
+    "requirementId": "req-cuelec-mode",
+    "sourceTitle": "CU Coventry course page: Electro-Mechanical Engineering BEng (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/cuc/course-structure/hnc-hnd-degree/electro-mechanical-engineering/?term=2026-27",
+    "updatedTime": "2026-04-14",
+    "version": "coventry-2026-04-14"
+  },
+  {
+    "evidenceId": "ev-cuph-qualification",
+    "requirementId": "req-cuph-qualification",
+    "sourceTitle": "CU Coventry course page: Public Health and Community Studies BA (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/cuc/course-structure/hnc-hnd-degree/public-health/",
+    "updatedTime": "2026-04-14",
+    "version": "coventry-2026-04-14"
+  },
+  {
+    "evidenceId": "ev-cuph-grade",
+    "requirementId": "req-cuph-grade",
+    "sourceTitle": "CU Coventry course page: Public Health and Community Studies BA (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/cuc/course-structure/hnc-hnd-degree/public-health/",
+    "updatedTime": "2026-04-14",
+    "version": "coventry-2026-04-14"
+  },
+  {
+    "evidenceId": "ev-cuph-english",
+    "requirementId": "req-cuph-english",
+    "sourceTitle": "CU Coventry course page: Public Health and Community Studies BA (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/cuc/course-structure/hnc-hnd-degree/public-health/",
+    "updatedTime": "2026-04-14",
+    "version": "coventry-2026-04-14"
+  },
+  {
+    "evidenceId": "ev-cuph-subject",
+    "requirementId": "req-cuph-subject",
+    "sourceTitle": "CU Coventry course page: Public Health and Community Studies BA (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/cuc/course-structure/hnc-hnd-degree/public-health/",
+    "updatedTime": "2026-04-14",
+    "version": "coventry-2026-04-14"
+  },
+  {
+    "evidenceId": "ev-cuph-campus",
+    "requirementId": "req-cuph-campus",
+    "sourceTitle": "CU Coventry course page: Public Health and Community Studies BA (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/cuc/course-structure/hnc-hnd-degree/public-health/",
+    "updatedTime": "2026-04-14",
+    "version": "coventry-2026-04-14"
+  },
+  {
+    "evidenceId": "ev-cuph-mode",
+    "requirementId": "req-cuph-mode",
+    "sourceTitle": "CU Coventry course page: Public Health and Community Studies BA (Hons)",
+    "sourceUrl": "https://www.coventry.ac.uk/cuc/course-structure/hnc-hnd-degree/public-health/",
+    "updatedTime": "2026-04-14",
+    "version": "coventry-2026-04-14"
+  },
+  {
+    "evidenceId": "ev-cubf-qualification",
+    "requirementId": "req-cubf-qualification",
+    "sourceTitle": "CU Coventry course page: Business Management and Leadership BA (Hons) with foundation year",
+    "sourceUrl": "https://www.coventry.ac.uk/cuc/course-structure/ug/business-mgt-leadership/?term=2026-27&type=foundation",
+    "updatedTime": "2026-04-15",
+    "version": "coventry-2026-04-15"
+  },
+  {
+    "evidenceId": "ev-cubf-grade",
+    "requirementId": "req-cubf-grade",
+    "sourceTitle": "CU Coventry course page: Business Management and Leadership BA (Hons) with foundation year",
+    "sourceUrl": "https://www.coventry.ac.uk/cuc/course-structure/ug/business-mgt-leadership/?term=2026-27&type=foundation",
+    "updatedTime": "2026-04-15",
+    "version": "coventry-2026-04-15"
+  },
+  {
+    "evidenceId": "ev-cubf-english",
+    "requirementId": "req-cubf-english",
+    "sourceTitle": "CU Coventry course page: Business Management and Leadership BA (Hons) with foundation year",
+    "sourceUrl": "https://www.coventry.ac.uk/cuc/course-structure/ug/business-mgt-leadership/?term=2026-27&type=foundation",
+    "updatedTime": "2026-04-15",
+    "version": "coventry-2026-04-15"
+  },
+  {
+    "evidenceId": "ev-cubf-subject",
+    "requirementId": "req-cubf-subject",
+    "sourceTitle": "CU Coventry course page: Business Management and Leadership BA (Hons) with foundation year",
+    "sourceUrl": "https://www.coventry.ac.uk/cuc/course-structure/ug/business-mgt-leadership/?term=2026-27&type=foundation",
+    "updatedTime": "2026-04-15",
+    "version": "coventry-2026-04-15"
+  },
+  {
+    "evidenceId": "ev-cubf-campus",
+    "requirementId": "req-cubf-campus",
+    "sourceTitle": "CU Coventry course page: Business Management and Leadership BA (Hons) with foundation year",
+    "sourceUrl": "https://www.coventry.ac.uk/cuc/course-structure/ug/business-mgt-leadership/?term=2026-27&type=foundation",
+    "updatedTime": "2026-04-15",
+    "version": "coventry-2026-04-15"
+  },
+  {
+    "evidenceId": "ev-cubf-mode",
+    "requirementId": "req-cubf-mode",
+    "sourceTitle": "CU Coventry course page: Business Management and Leadership BA (Hons) with foundation year",
+    "sourceUrl": "https://www.coventry.ac.uk/cuc/course-structure/ug/business-mgt-leadership/?term=2026-27&type=foundation",
+    "updatedTime": "2026-04-15",
+    "version": "coventry-2026-04-15"
+  },
+  {
+    "evidenceId": "ev-cuphf-qualification",
+    "requirementId": "req-cuphf-qualification",
+    "sourceTitle": "CU Coventry course page: Public Health and Community Studies BA (Hons) with foundation year",
+    "sourceUrl": "https://www.coventry.ac.uk/cuc/course-structure/hnc-hnd-degree/public-health/?type=foundation",
+    "updatedTime": "2026-04-15",
+    "version": "coventry-2026-04-15"
+  },
+  {
+    "evidenceId": "ev-cuphf-grade",
+    "requirementId": "req-cuphf-grade",
+    "sourceTitle": "CU Coventry course page: Public Health and Community Studies BA (Hons) with foundation year",
+    "sourceUrl": "https://www.coventry.ac.uk/cuc/course-structure/hnc-hnd-degree/public-health/?type=foundation",
+    "updatedTime": "2026-04-15",
+    "version": "coventry-2026-04-15"
+  },
+  {
+    "evidenceId": "ev-cuphf-english",
+    "requirementId": "req-cuphf-english",
+    "sourceTitle": "CU Coventry course page: Public Health and Community Studies BA (Hons) with foundation year",
+    "sourceUrl": "https://www.coventry.ac.uk/cuc/course-structure/hnc-hnd-degree/public-health/?type=foundation",
+    "updatedTime": "2026-04-15",
+    "version": "coventry-2026-04-15"
+  },
+  {
+    "evidenceId": "ev-cuphf-subject",
+    "requirementId": "req-cuphf-subject",
+    "sourceTitle": "CU Coventry course page: Public Health and Community Studies BA (Hons) with foundation year",
+    "sourceUrl": "https://www.coventry.ac.uk/cuc/course-structure/hnc-hnd-degree/public-health/?type=foundation",
+    "updatedTime": "2026-04-15",
+    "version": "coventry-2026-04-15"
+  },
+  {
+    "evidenceId": "ev-cuphf-campus",
+    "requirementId": "req-cuphf-campus",
+    "sourceTitle": "CU Coventry course page: Public Health and Community Studies BA (Hons) with foundation year",
+    "sourceUrl": "https://www.coventry.ac.uk/cuc/course-structure/hnc-hnd-degree/public-health/?type=foundation",
+    "updatedTime": "2026-04-15",
+    "version": "coventry-2026-04-15"
+  },
+  {
+    "evidenceId": "ev-cuphf-mode",
+    "requirementId": "req-cuphf-mode",
+    "sourceTitle": "CU Coventry course page: Public Health and Community Studies BA (Hons) with foundation year",
+    "sourceUrl": "https://www.coventry.ac.uk/cuc/course-structure/hnc-hnd-degree/public-health/?type=foundation",
+    "updatedTime": "2026-04-15",
+    "version": "coventry-2026-04-15"
+  }
+]

@@ -1,0 +1,249 @@
+[
+  {
+    "subject": "Computer Science",
+    "headlineCn": "计算机科学方向在考文垂的课程就业出口更偏向软件开发、数据与智能技术岗位。",
+    "headlineEn": "At Coventry, Computer Science points more directly toward software development, data, and intelligent-technology roles.",
+    "overviewCn": "当前版本主要参考考文垂 Computer Science BSc (Hons) 课程页的 careers and opportunities 内容。官网把就业出口集中在 software developer、web developer、mobile application developer、IT specialist、network analyst、data scientist 和 AI programmer 这些方向，因此这页会把你的推荐路径优先映射到通用软件、数据与数字基础设施岗位。",
+    "overviewEn": "This version mainly references the careers and opportunities content on Coventry's Computer Science BSc (Hons) course page. The official page highlights progression into software developer, web developer, mobile application developer, IT specialist, network analyst, data scientist, and AI programmer roles, so this page maps your pathway primarily toward software, data, and digital-infrastructure careers.",
+    "basisCn": "岗位与能力重点主要依据考文垂 Computer Science 课程页；行业方向和发展时间线为系统结合官网内容做的归纳，不是官网逐句原文。",
+    "basisEn": "Roles and skill focus are grounded mainly in Coventry's Computer Science course page; industry groupings and the staged roadmap are system-level syntheses based on the official content rather than line-by-line quotations.",
+    "rolesCn": ["软件开发工程师", "Web 开发工程师", "移动应用开发工程师", "IT 专员", "网络分析师", "数据科学岗位", "AI 程序方向"],
+    "rolesEn": ["Software Engineer", "Web Developer", "Mobile Application Developer", "IT Specialist", "Network Analyst", "Data Science Roles", "AI Programming Roles"],
+    "industriesCn": ["软件与平台产品", "企业 IT 与数字化转型", "数据与智能技术团队", "网络与数字基础设施"],
+    "industriesEn": ["Software and platform products", "Enterprise IT and digital transformation", "Data and intelligent-technology teams", "Networks and digital infrastructure"],
+    "skillsCn": ["编程与计算思维", "软件开发与测试流程", "数据与智能技术基础", "团队协作与专业沟通"],
+    "skillsEn": ["Programming and computational thinking", "Software-development and testing workflows", "Foundations in data and intelligent technologies", "Team collaboration and professional communication"],
+    "sources": [
+      {
+        "titleCn": "考文垂大学计算机科学本科（荣誉）课程页",
+        "titleEn": "Coventry University Computer Science BSc (Hons)",
+        "url": "https://www.coventry.ac.uk/course-structure/ug/eec/computer-science-mscibsc-hons/"
+      },
+      {
+        "titleCn": "考文垂大学软件工程本科（荣誉）课程页",
+        "titleEn": "Coventry University Software Engineering BSc (Hons)",
+        "url": "https://www.coventry.ac.uk/course-structure/ug/eec/software-engineering-bsc/"
+      },
+      {
+        "titleCn": "考文垂大学数据科学本硕连读/本科（荣誉）课程页",
+        "titleEn": "Coventry University Data Science MSci/BSc (Hons)",
+        "url": "https://www.coventry.ac.uk/course-structure/ug/eec/data-science-mscibsc/"
+      },
+      {
+        "titleCn": "考文垂大学道德黑客与网络安全本硕连读/本科（荣誉）课程页",
+        "titleEn": "Coventry University Ethical Hacking and Cyber Security MSci/BSc (Hons)",
+        "url": "https://www.coventry.ac.uk/course-structure/ug/eec/ethical-hacking-and-cybersecurity-bsc/?term=2025-26"
+      }
+    ],
+    "milestones": [
+      {
+        "stageCn": "0-2 年",
+        "stageEn": "0-2 years",
+        "titleCn": "先把编程基础做成可展示成果",
+        "titleEn": "Turn core programming into visible output",
+        "bodyCn": "优先把编程、系统基础和课程项目做成能展示的成果，因为考文垂课程页强调的软件开发类出口通常最看重可验证的实践能力。",
+        "bodyEn": "Prioritize programming, systems fundamentals, and course projects that can be shown publicly, because the software-facing roles highlighted by the course page tend to reward demonstrable practical ability."
+      },
+      {
+        "stageCn": "2-4 年",
+        "stageEn": "2-4 years",
+        "titleCn": "向数据、网络或智能方向做聚焦",
+        "titleEn": "Focus into data, networks, or intelligent technologies",
+        "bodyCn": "在中段把方向收窄到数据、网络、移动开发或智能技术之一，逐步形成比“泛计算机背景”更清晰的岗位画像。",
+        "bodyEn": "In the middle stage, narrow your focus toward data, networks, mobile development, or intelligent technologies so your profile becomes clearer than a generic computing background."
+      },
+      {
+        "stageCn": "4 年以后",
+        "stageEn": "After year 4",
+        "titleCn": "向平台型岗位或技术专长发展",
+        "titleEn": "Develop into platform roles or technical specialisms",
+        "bodyCn": "后续可以继续朝平台工程、网络分析、数据科学或 AI 应用方向深化，把课程训练转成更稳定的技术专长。",
+        "bodyEn": "Later progression can deepen into platform engineering, network analysis, data science, or AI applications, turning course-based preparation into a more stable technical specialism."
+      }
+    ]
+  },
+  {
+    "subject": "Business Analytics",
+    "headlineCn": "商业分析方向在考文垂更偏向数据驱动业务岗位和跨部门决策支持。",
+    "headlineEn": "At Coventry, Business Analytics leans more toward data-driven business roles and cross-functional decision support.",
+    "overviewCn": "当前版本参考考文垂本科 Business Analytics and Management BSc (Hons) 以及硕士 Business Analytics MSc 的官方课程页。官网明确出现的岗位包括 business analyst、data analyst、sales and retail analyst、supply chain associate、financial analyst、marketing data analyst 和 operations manager，因此这页会把你的升学路径更多映射到分析、运营、营销和业务决策相关岗位。",
+    "overviewEn": "This version draws on Coventry's official Business Analytics and Management BSc (Hons) page together with the Business Analytics MSc course page. The official careers content explicitly mentions roles such as business analyst, data analyst, sales and retail analyst, supply chain associate, financial analyst, marketing data analyst, and operations manager, so this page maps your pathway toward analytics, operations, marketing, and business decision-support work.",
+    "basisCn": "岗位示例主要来自考文垂官方课程页；行业划分与发展时间线为系统结合官网职位类型做的归纳。",
+    "basisEn": "Role examples come mainly from official Coventry course pages; industry grouping and the staged roadmap are system syntheses based on those official role patterns.",
+    "rolesCn": ["商业分析师", "数据分析师", "零售与销售分析师", "供应链岗位", "财务分析师", "营销数据分析师", "运营管理方向"],
+    "rolesEn": ["Business Analyst", "Data Analyst", "Sales and Retail Analyst", "Supply Chain Roles", "Financial Analyst", "Marketing Data Analyst", "Operations Management Roles"],
+    "industriesCn": ["咨询与业务优化", "零售与电商", "金融与商业服务", "供应链与运营管理"],
+    "industriesEn": ["Consulting and business optimisation", "Retail and e-commerce", "Finance and business services", "Supply chain and operations management"],
+    "skillsCn": ["数据解释与商业表达", "分析建模与可视化", "业务问题拆解", "跨团队汇报与决策支持"],
+    "skillsEn": ["Data interpretation and business communication", "Analytical modelling and visualisation", "Business problem framing", "Cross-team reporting and decision support"],
+    "sources": [
+      {
+        "titleCn": "考文垂大学商业分析与管理本科（荣誉）课程页",
+        "titleEn": "Coventry University Business Analytics and Management BSc (Hons)",
+        "url": "https://www.coventry.ac.uk/course-structure/ug/cbl/business-analytics-management/"
+      },
+      {
+        "titleCn": "考文垂大学商业分析硕士课程页",
+        "titleEn": "Coventry University Business Analytics MSc",
+        "url": "https://www.coventry.ac.uk/course-structure/pg/cbl/business-analytics-msc/"
+      },
+      {
+        "titleCn": "CU Coventry 商业管理与领导力本科（荣誉）课程页",
+        "titleEn": "CU Coventry Business Management and Leadership BA (Hons)",
+        "url": "https://www.coventry.ac.uk/cuc/course-structure/hnc-hnd-degree/business-mgt-leadership/"
+      }
+    ],
+    "milestones": [
+      {
+        "stageCn": "0-2 年",
+        "stageEn": "0-2 years",
+        "titleCn": "先把分析工具和业务表达搭起来",
+        "titleEn": "Build analytics tools and business communication first",
+        "bodyCn": "早期最重要的是把分析工具、基础建模和业务表达能力一起建立起来，因为官网岗位大多不是纯技术位，而是面向业务决策支持。",
+        "bodyEn": "The first priority is to build analytics tools, basic modelling, and business communication together, because the roles highlighted officially are not purely technical and are tied closely to business decision support."
+      },
+      {
+        "stageCn": "2-4 年",
+        "stageEn": "2-4 years",
+        "titleCn": "向行业分析场景靠拢",
+        "titleEn": "Move toward real business-analysis scenarios",
+        "bodyCn": "中段应尽量让自己进入营销、运营、零售或供应链等真实分析场景，把分析结论变成能被团队采用的建议。",
+        "bodyEn": "In the middle stage, aim to work within real marketing, operations, retail, or supply-chain contexts so your analysis turns into recommendations teams can actually use."
+      },
+      {
+        "stageCn": "4 年以后",
+        "stageEn": "After year 4",
+        "titleCn": "向策略、运营或高级分析方向发展",
+        "titleEn": "Develop toward strategy, operations, or advanced analytics",
+        "bodyCn": "后续可以继续分化到商业策略、运营管理、财务分析或更深的数据分析岗位。",
+        "bodyEn": "Later progression can branch into business strategy, operations management, financial analysis, or more advanced analytics roles."
+      }
+    ]
+  },
+  {
+    "subject": "Engineering",
+    "headlineCn": "工程方向在考文垂更贴近制造、汽车、航空航天和大型工程产业链。",
+    "headlineEn": "At Coventry, Engineering aligns more directly with manufacturing, automotive, aerospace, and broader engineering supply chains.",
+    "overviewCn": "当前版本主要参考考文垂 Mechanical Engineering MEng/BEng (Hons) 官方课程页。官网 careers and opportunities 以及 placement 信息把学生能力和行业出口更多落在 aerospace、automotive、rail、marine、construction、defence 等场景，同时展示了 Jaguar Land Rover、Cummins、GE Oil and Gas、Rolls-Royce 等相关雇主，因此页面会把工程方向优先映射到设计、制造、测试和项目协同岗位。",
+    "overviewEn": "This version mainly references Coventry's official Mechanical Engineering MEng/BEng (Hons) page. The careers and opportunities and placement content point strongly toward aerospace, automotive, rail, marine, construction, and defence contexts, with employer examples such as Jaguar Land Rover, Cummins, GE Oil and Gas, and Rolls-Royce, so the page maps Engineering primarily toward design, manufacturing, testing, and project-coordination roles.",
+    "basisCn": "行业与雇主示例来自考文垂工程课程页；岗位称呼和阶段路线为系统根据官网产业出口做的归纳。",
+    "basisEn": "Industry and employer examples come from Coventry's engineering course page; role labels and staged progression are system-level syntheses based on those official industry pathways.",
+    "rolesCn": ["设计工程岗位", "制造工程岗位", "测试与验证岗位", "工程项目协同岗位", "技术咨询与应用支持岗位"],
+    "rolesEn": ["Design engineering roles", "Manufacturing engineering roles", "Testing and validation roles", "Engineering project-coordination roles", "Technical consulting and application-support roles"],
+    "industriesCn": ["汽车工程", "航空航天", "制造与设备系统", "基础设施与大型工程"],
+    "industriesEn": ["Automotive engineering", "Aerospace", "Manufacturing and equipment systems", "Infrastructure and large-scale engineering"],
+    "skillsCn": ["工程分析与问题求解", "设计与实验验证", "项目沟通与团队协作", "行业软件与工程规范"],
+    "skillsEn": ["Engineering analysis and problem solving", "Design and experimental validation", "Project communication and teamwork", "Industry software and engineering standards"],
+    "sources": [
+      {
+        "titleCn": "考文垂大学机械工程本硕连读/本科（荣誉）课程页",
+        "titleEn": "Coventry University Mechanical Engineering MEng/BEng (Hons)",
+        "url": "https://www.coventry.ac.uk/course-structure/ug/eec/mechanical-engineering-mengbeng-hons/"
+      },
+      {
+        "titleCn": "考文垂大学土木工程本硕连读/本科（荣誉）课程页",
+        "titleEn": "Coventry University Civil Engineering MEng/BEng (Hons)",
+        "url": "https://www.coventry.ac.uk/course-structure/ug/eec/civil-engineering-mengbeng/"
+      },
+      {
+        "titleCn": "考文垂大学土木与环境工程本科（荣誉）课程页",
+        "titleEn": "Coventry University Civil and Environmental Engineering BEng (Hons)",
+        "url": "https://www.coventry.ac.uk/course-structure/ug/eec/civil-and-environmental-engineering-beng/?term=2026-27"
+      },
+      {
+        "titleCn": "CU Coventry 机电工程本科（荣誉）课程页",
+        "titleEn": "CU Coventry Electro-Mechanical Engineering BEng (Hons)",
+        "url": "https://www.coventry.ac.uk/cuc/course-structure/hnc-hnd-degree/electro-mechanical-engineering/?term=2026-27"
+      }
+    ],
+    "milestones": [
+      {
+        "stageCn": "0-2 年",
+        "stageEn": "0-2 years",
+        "titleCn": "先把工程基础和工具用熟",
+        "titleEn": "Strengthen engineering fundamentals and tools first",
+        "bodyCn": "早期先把工程计算、设计理解和实验能力打稳，因为官网展示的产业出口都建立在扎实的工程基础之上。",
+        "bodyEn": "The early stage should focus on engineering calculations, design understanding, and experimental skills, because the official industry pathways all rely on strong engineering fundamentals."
+      },
+      {
+        "stageCn": "2-4 年",
+        "stageEn": "2-4 years",
+        "titleCn": "通过项目或实习进入产业场景",
+        "titleEn": "Use projects or placements to enter industry contexts",
+        "bodyCn": "中段最关键的是把课程训练转进汽车、制造、测试或大型工程项目场景，形成真实工程协作证据。",
+        "bodyEn": "The most important middle-stage step is to move from coursework into automotive, manufacturing, testing, or major engineering project settings and build evidence of real engineering collaboration."
+      },
+      {
+        "stageCn": "4 年以后",
+        "stageEn": "After year 4",
+        "titleCn": "向专业工程岗位或项目主导发展",
+        "titleEn": "Develop into specialist engineering or project-led roles",
+        "bodyCn": "后续可以继续向设计、验证、制造优化或项目主导方向细分，形成更稳定的工程专业身份。",
+        "bodyEn": "Later progression can specialise into design, validation, manufacturing optimisation, or project-led pathways, creating a more stable engineering identity."
+      }
+    ]
+  },
+  {
+    "subject": "Health Sciences",
+    "headlineCn": "健康科学方向在考文垂更偏向公共健康、健康促进和社区层面的数据与服务改进。",
+    "headlineEn": "At Coventry, Health Sciences leans more toward public health, health promotion, and community-level data and service improvement.",
+    "overviewCn": "当前版本主要参考考文垂 Public Health BSc (Hons) 课程页以及 Health and Community Wellbeing 页面。官网更强调 prevention、promotion、protection、数据解释、群体健康需求评估、健康信息沟通、社区协作与伦理领导，因此这页会把健康科学方向优先映射到公共健康支持、项目协作、健康促进和研究数据支持等岗位。",
+    "overviewEn": "This version mainly references Coventry's Public Health BSc (Hons) page together with its Health and Community Wellbeing page. The official emphasis falls on prevention, promotion, protection, data interpretation, population-needs assessment, health communication, community collaboration, and ethical leadership, so this page maps Health Sciences mainly toward public-health support, project coordination, health-promotion, and research-data support roles.",
+    "basisCn": "能力重点直接参考考文垂 Public Health 页面；岗位名称与发展路线为系统依据官网能力和场景做的归纳。",
+    "basisEn": "Skill focus is grounded directly in Coventry's Public Health page; role labels and staged development are system syntheses based on those official competencies and contexts.",
+    "rolesCn": ["公共健康支持岗位", "健康促进岗位", "社区健康项目协同岗位", "研究数据支持岗位", "健康服务改进岗位"],
+    "rolesEn": ["Public health support roles", "Health-promotion roles", "Community health project-coordination roles", "Research data-support roles", "Health-service improvement roles"],
+    "industriesCn": ["公共健康项目", "社区与健康促进服务", "医疗与照护体系支持", "研究与健康数据支持"],
+    "industriesEn": ["Public health programmes", "Community and health-promotion services", "Healthcare and care-system support", "Research and health-data support"],
+    "skillsCn": ["定性与定量健康数据理解", "群体健康需求评估", "健康信息沟通", "社区合作与伦理实践"],
+    "skillsEn": ["Qualitative and quantitative health-data literacy", "Population-needs assessment", "Health communication", "Community partnership and ethical practice"],
+    "sources": [
+      {
+        "titleCn": "考文垂大学公共健康本科（荣誉）课程页",
+        "titleEn": "Coventry University Public Health BSc (Hons)",
+        "url": "https://www.coventry.ac.uk/course-structure/ug/hls/public-health-bsc/"
+      },
+      {
+        "titleCn": "考文垂大学健康与社区福祉研究页面",
+        "titleEn": "Coventry University Health and Community Wellbeing Research",
+        "url": "https://www.coventry.ac.uk/research/about-us/health-community-wellbeing-research/"
+      },
+      {
+        "titleCn": "考文垂大学数字健康干预研究页面",
+        "titleEn": "Coventry University Digital Health Interventions",
+        "url": "https://www.coventry.ac.uk/research/areas-of-research/centre-for-intelligent-healthcare/our-research/behaviour-and-implementation-science/"
+      },
+      {
+        "titleCn": "CU Coventry 公共健康与社区研究本科（荣誉）课程页",
+        "titleEn": "CU Coventry Public Health and Community Studies BA (Hons)",
+        "url": "https://www.coventry.ac.uk/cuc/course-structure/hnc-hnd-degree/public-health/"
+      }
+    ],
+    "milestones": [
+      {
+        "stageCn": "0-2 年",
+        "stageEn": "0-2 years",
+        "titleCn": "先建立健康场景和数据判断基础",
+        "titleEn": "Build foundations in health contexts and data judgement",
+        "bodyCn": "前期重点是理解健康服务场景、基本数据判断和公共健康逻辑，为后续进入真实服务或项目环境做准备。",
+        "bodyEn": "The early stage should focus on understanding health-service contexts, basic data judgement, and public-health logic to prepare for real service or project environments."
+      },
+      {
+        "stageCn": "2-4 年",
+        "stageEn": "2-4 years",
+        "titleCn": "进入项目、社区或研究支持场景",
+        "titleEn": "Move into project, community, or research-support settings",
+        "bodyCn": "中段更适合通过项目、社区实践或研究协作，把健康信息沟通和服务改进能力做成真实经历。",
+        "bodyEn": "The middle stage is best used to gain project, community, or research-support experience that turns health communication and service-improvement skills into real evidence."
+      },
+      {
+        "stageCn": "4 年以后",
+        "stageEn": "After year 4",
+        "titleCn": "向公共健康治理或服务改进发展",
+        "titleEn": "Develop toward public-health governance or service improvement",
+        "bodyCn": "后续可以继续向公共健康治理、项目管理、健康促进或健康数据支持方向细化。",
+        "bodyEn": "Later progression can specialise further into public-health governance, project management, health promotion, or health-data support."
+      }
+    ]
+  }
+]
